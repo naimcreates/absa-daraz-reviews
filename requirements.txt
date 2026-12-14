@@ -1,0 +1,10 @@
+# Baselines (local CPU)
+pandas
+numpy
+scikit-learn
+openpyxl
+pyarrow
+
+# Transformer (Google Colab recommended — free T4 GPU)
+torch
+transformers

@@ -1,0 +1,2446 @@
+[
+ {
+  "sample_no": 1,
+  "review_id": "59130482556084",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 3,
+  "category": "charging_cables",
+  "text": "Very cheaply built and not up to the mark..",
+  "annotations": [
+   {
+    "aspect_term": "build",
+    "opinion": "cheaply built/not up to mark",
+    "sentiment": "neg",
+    "normalized_aspect": "build_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 2,
+  "review_id": "32880320480853",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 1,
+  "category": "storage_devices",
+  "text": "খুব বাজে অভিজ্ঞতা, অর্ডার করলাম মেমোরি দিল পেনড্রাইভ। এই পেন্ড্রাই দিয়ে আমি কি করবো? কি অর্ডার করছি আর কি দিচ্ছে তা তো দেখে দেয়া উচিত। আবার বলবে ভুল হয়ে গেছে। উনাদের গাফলতির কারনে ক্রেতাদের এত ভুক্তভোগী হতে হয়।",
+  "annotations": [
+   {
+    "aspect_term": "product delivered",
+    "opinion": "memory ordered, pendrive given",
+    "sentiment": "neg",
+    "normalized_aspect": "wrong_product"
+   },
+   {
+    "aspect_term": "seller care",
+    "opinion": "careless",
+    "sentiment": "neg",
+    "normalized_aspect": "seller_service"
+   }
+  ]
+ },
+ {
+  "sample_no": 3,
+  "review_id": "48708295012437",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 3,
+  "category": "home_appliances",
+  "text": "sob tiktak ase ata tana 8 -9 gonta pojon to cole bataso valo.but ami je colour caici se colour de nai ar dam onujai ponno coto.",
+  "annotations": [
+   {
+    "aspect_term": "runtime",
+    "opinion": "8-9 hours",
+    "sentiment": "pos",
+    "normalized_aspect": "battery_backup"
+   },
+   {
+    "aspect_term": "airflow",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "airflow"
+   },
+   {
+    "aspect_term": "colour",
+    "opinion": "wrong colour given",
+    "sentiment": "neg",
+    "normalized_aspect": "colour_match"
+   },
+   {
+    "aspect_term": "size for price",
+    "opinion": "small",
+    "sentiment": "neg",
+    "normalized_aspect": "size_value"
+   }
+  ]
+ },
+ {
+  "sample_no": 4,
+  "review_id": "57346230545502",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 5,
+  "category": "earbuds_headphones",
+  "text": "good but battery backup kom.aound and bass pa hir like beast level",
+  "annotations": [
+   {
+    "aspect_term": "battery backup",
+    "opinion": "low",
+    "sentiment": "neg",
+    "normalized_aspect": "battery_backup"
+   },
+   {
+    "aspect_term": "sound",
+    "opinion": "beast level",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "bass",
+    "opinion": "beast level",
+    "sentiment": "pos",
+    "normalized_aspect": "bass"
+   }
+  ]
+ },
+ {
+  "sample_no": 5,
+  "review_id": "22641264149967",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "computer_accessories",
+  "text": "Minecraft player ther jonno best 1 dragging e 20 cps uthe",
+  "annotations": [
+   {
+    "aspect_term": "drag clicking",
+    "opinion": "20 cps",
+    "sentiment": "pos",
+    "normalized_aspect": "gaming_performance"
+   }
+  ]
+ },
+ {
+  "sample_no": 6,
+  "review_id": "55677510613868",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "neckbands",
+  "text": "পোডাক্ট প্যাকেজিং অনেক বাজে,, ভেতরে যে প্যাকেটি দিয়েছে ওটা অন্য কোনো পন্যর। আর কোয়ালিটি খারাপ,, sms এর রিপ্লাই দেওয়ার ধরন দেখে বুঝেছিলাম পোডাক্টটা খারাপ হবে,, সাথে ইয়ারফোন এর যে মাইক হয় ওটাতে রাবার দেয় কিন্তু দেয় নি।। সব মিলিয়ে পোডাক্টটা ভালো না প্যাকেজিং ও ভালো না",
+  "annotations": [
+   {
+    "aspect_term": "packaging",
+    "opinion": "very bad/wrong packet",
+    "sentiment": "neg",
+    "normalized_aspect": "packaging"
+   },
+   {
+    "aspect_term": "quality",
+    "opinion": "bad",
+    "sentiment": "neg",
+    "normalized_aspect": "build_quality"
+   },
+   {
+    "aspect_term": "seller reply",
+    "opinion": "bad tone",
+    "sentiment": "neg",
+    "normalized_aspect": "seller_service"
+   },
+   {
+    "aspect_term": "mic rubber",
+    "opinion": "missing",
+    "sentiment": "neg",
+    "normalized_aspect": "accessories_included"
+   }
+  ]
+ },
+ {
+  "sample_no": 7,
+  "review_id": "58117106653832",
+  "language": "mixed_bn_en",
+  "lang_group": "mixed",
+  "rating": 1,
+  "category": "trimmers_shavers",
+  "text": "10hrs charge দিয়েও ফুল চার্জ হয় না। 10min ও ইউজ করা যায়না, নিজে থেকে স্পিড কম বেশী হতে থাকে। Very disappointed 😔😔😔",
+  "annotations": [
+   {
+    "aspect_term": "charging",
+    "opinion": "10h not full",
+    "sentiment": "neg",
+    "normalized_aspect": "charging"
+   },
+   {
+    "aspect_term": "usage time",
+    "opinion": "<10 min",
+    "sentiment": "neg",
+    "normalized_aspect": "battery_backup"
+   },
+   {
+    "aspect_term": "speed",
+    "opinion": "fluctuates",
+    "sentiment": "neg",
+    "normalized_aspect": "performance_stability"
+   }
+  ]
+ },
+ {
+  "sample_no": 8,
+  "review_id": "49311850170849",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 5,
+  "category": "earbuds_headphones",
+  "text": "Alhamdulillah valo product.\\nkinto delivery boy er bebohar kharap chilo.\\n",
+  "annotations": [
+   {
+    "aspect_term": "product",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   },
+   {
+    "aspect_term": "delivery boy behaviour",
+    "opinion": "bad",
+    "sentiment": "neg",
+    "normalized_aspect": "delivery_staff_behaviour"
+   }
+  ]
+ },
+ {
+  "sample_no": 9,
+  "review_id": "33122059010760",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 1,
+  "category": "monitors_printers",
+  "text": "totally waste of money.kindly keu neben na.akber nosto houar por serviceing korte disilam.kintu kono lav hoi nai.pc monitor open hoi na.cpu er fan ghure.no garanty or warenty.shudhu eye wash.",
+  "annotations": [
+   {
+    "aspect_term": "value",
+    "opinion": "waste of money",
+    "sentiment": "neg",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "servicing",
+    "opinion": "no benefit",
+    "sentiment": "neg",
+    "normalized_aspect": "after_sales_service"
+   },
+   {
+    "aspect_term": "monitor power",
+    "opinion": "doesn't turn on",
+    "sentiment": "neg",
+    "normalized_aspect": "functionality"
+   },
+   {
+    "aspect_term": "warranty",
+    "opinion": "none/eye wash",
+    "sentiment": "neg",
+    "normalized_aspect": "warranty"
+   }
+  ]
+ },
+ {
+  "sample_no": 10,
+  "review_id": "40854966612705",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 4,
+  "category": "computer_accessories",
+  "text": "অনেক ভালো জিনিস সময় মতো হাতে পেলাম... আপনারাও চাইলে নিতে পারেন 😊😊",
+  "annotations": [
+   {
+    "aspect_term": "product",
+    "opinion": "very good",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   },
+   {
+    "aspect_term": "delivery time",
+    "opinion": "on time",
+    "sentiment": "pos",
+    "normalized_aspect": "delivery_speed"
+   }
+  ]
+ },
+ {
+  "sample_no": 11,
+  "review_id": "59330289203429",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 2,
+  "category": "home_appliances",
+  "text": "পুরাই ফালতু কেউ নেবেন না ঠিকমতো ফিটিং করতে পারেনা।",
+  "annotations": [
+   {
+    "aspect_term": "fitting",
+    "opinion": "can't fit properly",
+    "sentiment": "neg",
+    "normalized_aspect": "fitting_installation"
+   }
+  ]
+ },
+ {
+  "sample_no": 12,
+  "review_id": "55943975303688",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 3,
+  "category": "home_appliances",
+  "text": "Seller response is very slow. Pathao didn’t delivery the product. I had received from their pick up point.",
+  "annotations": [
+   {
+    "aspect_term": "seller response",
+    "opinion": "very slow",
+    "sentiment": "neg",
+    "normalized_aspect": "seller_service"
+   },
+   {
+    "aspect_term": "delivery",
+    "opinion": "not delivered, pickup needed",
+    "sentiment": "neg",
+    "normalized_aspect": "delivery_service"
+   }
+  ]
+ },
+ {
+  "sample_no": 13,
+  "review_id": "38203084645509",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "cctv_cameras",
+  "text": "Got the product with good condition and within short time. Everything is working really well. But no invoice is given with the product.",
+  "annotations": [
+   {
+    "aspect_term": "product condition",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "product_condition"
+   },
+   {
+    "aspect_term": "delivery time",
+    "opinion": "short",
+    "sentiment": "pos",
+    "normalized_aspect": "delivery_speed"
+   },
+   {
+    "aspect_term": "functioning",
+    "opinion": "working well",
+    "sentiment": "pos",
+    "normalized_aspect": "functionality"
+   },
+   {
+    "aspect_term": "invoice",
+    "opinion": "not given",
+    "sentiment": "neg",
+    "normalized_aspect": "invoice_documentation"
+   }
+  ]
+ },
+ {
+  "sample_no": 14,
+  "review_id": "53843420375536",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 3,
+  "category": "computer_accessories",
+  "text": "দূর থেকে কাজ করে ৩০সেকেন্ড, আর কিছুক্ষন পর রেস্পন্স করে। ধরেন হাত ঘুরালেন ৩-৪সেকেন্ড পর রেস্পন্স করবে। এভাবে পরে রেস্পন্স করে। usb খুলে আবার দিলে আবার ৩-৪মিনিট ঠিক চলে। Haier p7 সিরিজ লেটেস্ট google tv তে",
+  "annotations": [
+   {
+    "aspect_term": "response lag",
+    "opinion": "30s then delayed",
+    "sentiment": "neg",
+    "normalized_aspect": "responsiveness"
+   },
+   {
+    "aspect_term": "connection stability",
+    "opinion": "needs USB replug",
+    "sentiment": "neg",
+    "normalized_aspect": "connectivity"
+   }
+  ]
+ },
+ {
+  "sample_no": 15,
+  "review_id": "39356409047998",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 5,
+  "category": "earbuds_headphones",
+  "text": "ostir product but copy to copy oi sound - 4/5 looks - 5/5 charging halka issues ase seta holo buds gula case e charge e dite somoy halka guto dite hoy noyto charge hoy na battery beckup - 4/5",
+  "annotations": [
+   {
+    "aspect_term": "sound",
+    "opinion": "4/5",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "looks",
+    "opinion": "5/5",
+    "sentiment": "pos",
+    "normalized_aspect": "design"
+   },
+   {
+    "aspect_term": "charging in case",
+    "opinion": "needs push, else no charge",
+    "sentiment": "neg",
+    "normalized_aspect": "charging"
+   },
+   {
+    "aspect_term": "battery backup",
+    "opinion": "4/5",
+    "sentiment": "pos",
+    "normalized_aspect": "battery_backup"
+   }
+  ]
+ },
+ {
+  "sample_no": 16,
+  "review_id": "20229298471580",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 4,
+  "category": "keyboards",
+  "text": "the \"2\" key writes comma instead of \"2\" but according to price it is gud",
+  "annotations": [
+   {
+    "aspect_term": "2 key",
+    "opinion": "writes comma",
+    "sentiment": "neg",
+    "normalized_aspect": "key_function"
+   },
+   {
+    "aspect_term": "price",
+    "opinion": "good for price",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   }
+  ]
+ },
+ {
+  "sample_no": 17,
+  "review_id": "41760260512437",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 1,
+  "category": "home_appliances",
+  "text": "নষ্ট মাল দিছে আমারে। কষ্টের টাকা জলে গেলো।",
+  "annotations": [
+   {
+    "aspect_term": "product condition",
+    "opinion": "damaged/defective given",
+    "sentiment": "neg",
+    "normalized_aspect": "product_condition"
+   }
+  ]
+ },
+ {
+  "sample_no": 18,
+  "review_id": "54419931549033",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 5,
+  "category": "drones",
+  "text": "Alhamdullilah.. Kom dame osadharon Ekti drone sobai nite pare . Camera quality dam onujai thik asay range 150-180 meters jai . 100/100 stable … ei budget e sera drone eti……..",
+  "annotations": [
+   {
+    "aspect_term": "price",
+    "opinion": "low price amazing",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "camera quality",
+    "opinion": "ok for price",
+    "sentiment": "neu",
+    "normalized_aspect": "camera"
+   },
+   {
+    "aspect_term": "range",
+    "opinion": "150-180m",
+    "sentiment": "pos",
+    "normalized_aspect": "range"
+   },
+   {
+    "aspect_term": "stability",
+    "opinion": "100/100 stable",
+    "sentiment": "pos",
+    "normalized_aspect": "flight_stability"
+   }
+  ]
+ },
+ {
+  "sample_no": 19,
+  "review_id": "39791377747820",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 1,
+  "category": "speakers",
+  "text": "একদমই ছোট, আর সাউণ্ড মটেও ভালো না, যোর ও কম। আমার মতে একটুও ভালো না",
+  "annotations": [
+   {
+    "aspect_term": "size",
+    "opinion": "very small",
+    "sentiment": "neg",
+    "normalized_aspect": "size"
+   },
+   {
+    "aspect_term": "sound",
+    "opinion": "not good",
+    "sentiment": "neg",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "volume",
+    "opinion": "low",
+    "sentiment": "neg",
+    "normalized_aspect": "volume"
+   }
+  ]
+ },
+ {
+  "sample_no": 20,
+  "review_id": "59569329869198",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 1,
+  "category": "earbuds_headphones",
+  "text": "দাম হিসাবে মোটামুটি ভালো, তবে কথা আস্তে আসে মানে মাইক্রুফোনে ডিস্টার্ব আছে",
+  "annotations": [
+   {
+    "aspect_term": "price value",
+    "opinion": "okay for price",
+    "sentiment": "neu",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "microphone",
+    "opinion": "disturbance/voice low",
+    "sentiment": "neg",
+    "normalized_aspect": "microphone"
+   }
+  ]
+ },
+ {
+  "sample_no": 21,
+  "review_id": "27004262221860",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 1,
+  "category": "tv_boxes",
+  "text": "Fake product, it,s only 1GB+4GB version which price is below tk1800/-",
+  "annotations": [
+   {
+    "aspect_term": "authenticity/spec",
+    "opinion": "fake, only 1+4GB",
+    "sentiment": "neg",
+    "normalized_aspect": "authenticity_spec"
+   },
+   {
+    "aspect_term": "price",
+    "opinion": "overpriced",
+    "sentiment": "neg",
+    "normalized_aspect": "price_value"
+   }
+  ]
+ },
+ {
+  "sample_no": 22,
+  "review_id": "50069834602786",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 2,
+  "category": "tv_boxes",
+  "text": "ভালূ কিন্তূ মাঝে মাঝে ডিসকানেক্ট হয়ে যায় এর কোন সমাধান কি আছে",
+  "annotations": [
+   {
+    "aspect_term": "overall",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   },
+   {
+    "aspect_term": "connection",
+    "opinion": "disconnects sometimes",
+    "sentiment": "neg",
+    "normalized_aspect": "connectivity"
+   }
+  ]
+ },
+ {
+  "sample_no": 23,
+  "review_id": "57667201513868",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "neckbands",
+  "text": "আমার এই প্রোডাক্টটি অন হচ্ছে না চার্জে লাগালেও চার্জ নিচ্ছে না",
+  "annotations": [
+   {
+    "aspect_term": "power on",
+    "opinion": "doesn't turn on",
+    "sentiment": "neg",
+    "normalized_aspect": "functionality"
+   },
+   {
+    "aspect_term": "charging",
+    "opinion": "doesn't charge",
+    "sentiment": "neg",
+    "normalized_aspect": "charging"
+   }
+  ]
+ },
+ {
+  "sample_no": 24,
+  "review_id": "53734179124011",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 5,
+  "category": "home_appliances",
+  "text": "Overall good, oneak gorom hoy tobe chalanor moton.",
+  "annotations": [
+   {
+    "aspect_term": "overall",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   },
+   {
+    "aspect_term": "heating",
+    "opinion": "gets very hot",
+    "sentiment": "neg",
+    "normalized_aspect": "heating"
+   }
+  ]
+ },
+ {
+  "sample_no": 25,
+  "review_id": "50694806008876",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 4,
+  "category": "home_appliances",
+  "text": "ভালো প্রোডাকট মনে হয়েছে হিট ক্যাপাসিটি অনেক ভালো। তবে পানি গরম হলে অটো বন্ধ হয় না",
+  "annotations": [
+   {
+    "aspect_term": "heat capacity",
+    "opinion": "very good",
+    "sentiment": "pos",
+    "normalized_aspect": "heating_performance"
+   },
+   {
+    "aspect_term": "auto shutoff",
+    "opinion": "doesn't stop when hot",
+    "sentiment": "neg",
+    "normalized_aspect": "safety_auto_off"
+   }
+  ]
+ },
+ {
+  "sample_no": 26,
+  "review_id": "42597109047998",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 4,
+  "category": "earbuds_headphones",
+  "text": "Sound quality valoi.. touch valo vabe kaj kore.. Thank you seller",
+  "annotations": [
+   {
+    "aspect_term": "sound quality",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "touch control",
+    "opinion": "works well",
+    "sentiment": "pos",
+    "normalized_aspect": "touch_control"
+   }
+  ]
+ },
+ {
+  "sample_no": 27,
+  "review_id": "38995349710960",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "smartwatches",
+  "text": "Very very fast delivery and cheap and good quality product. Highly recommended",
+  "annotations": [
+   {
+    "aspect_term": "delivery",
+    "opinion": "very fast",
+    "sentiment": "pos",
+    "normalized_aspect": "delivery_speed"
+   },
+   {
+    "aspect_term": "price",
+    "opinion": "cheap",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "quality",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "build_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 28,
+  "review_id": "56571636803429",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "home_appliances",
+  "text": "আমার কাছে আগেই একটা কিছু দামি কেটলি ছিলো,, আর এটা ২ লিটার হওয়ার পরও দেখতে আর ব্যবহার করতে, কমদামি মনে হয়েছে,, তবে দাম হিসাবে চলে আরকি,,,",
+  "annotations": [
+   {
+    "aspect_term": "looks/feel",
+    "opinion": "feels cheap",
+    "sentiment": "neg",
+    "normalized_aspect": "build_quality"
+   },
+   {
+    "aspect_term": "capacity",
+    "opinion": "2 litre",
+    "sentiment": "neu",
+    "normalized_aspect": "capacity"
+   },
+   {
+    "aspect_term": "price value",
+    "opinion": "acceptable for price",
+    "sentiment": "neu",
+    "normalized_aspect": "price_value"
+   }
+  ]
+ },
+ {
+  "sample_no": 29,
+  "review_id": "48215898705368",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 4,
+  "category": "speakers",
+  "text": "valoi Tobe ei dame mone Hoy Stok dibe na r",
+  "annotations": [
+   {
+    "aspect_term": "overall",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   },
+   {
+    "aspect_term": "stock availability",
+    "opinion": "doubts restock at price",
+    "sentiment": "neu",
+    "normalized_aspect": "availability"
+   }
+  ]
+ },
+ {
+  "sample_no": 30,
+  "review_id": "58226664590054",
+  "language": "mixed_bn_en",
+  "lang_group": "mixed",
+  "rating": 3,
+  "category": "speakers",
+  "text": "Thanks... Bro... Best product... ✌️ চাইলে আপনারও নিতে পারেন।",
+  "annotations": [
+   {
+    "aspect_term": "overall",
+    "opinion": "best product",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 31,
+  "review_id": "46563482611023",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 5,
+  "category": "neckbands",
+  "text": "ami ata 4month use kore review ditasi onk bhalo product ❤️ price onu Jai ata onk bhalo product ❤️ 100% charge hole 1din Pura chalano Jai . highly recommended to buy this product ❤️ kintu delivery service ta bhalo na ar packaging ta ai kintu nite paren ❤️",
+  "annotations": [
+   {
+    "aspect_term": "durability",
+    "opinion": "4 months good",
+    "sentiment": "pos",
+    "normalized_aspect": "durability"
+   },
+   {
+    "aspect_term": "price value",
+    "opinion": "very good for price",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "battery",
+    "opinion": "1 day on full charge",
+    "sentiment": "pos",
+    "normalized_aspect": "battery_backup"
+   },
+   {
+    "aspect_term": "delivery service",
+    "opinion": "not good",
+    "sentiment": "neg",
+    "normalized_aspect": "delivery_service"
+   },
+   {
+    "aspect_term": "packaging",
+    "opinion": "not good (implied)",
+    "sentiment": "neg",
+    "normalized_aspect": "packaging"
+   }
+  ]
+ },
+ {
+  "sample_no": 32,
+  "review_id": "45913797886460",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 1,
+  "category": "hair_dryers",
+  "text": "without any warranty card how can u send?..... very slow product ....poor quality",
+  "annotations": [
+   {
+    "aspect_term": "warranty card",
+    "opinion": "missing",
+    "sentiment": "neg",
+    "normalized_aspect": "warranty"
+   },
+   {
+    "aspect_term": "speed/power",
+    "opinion": "very slow",
+    "sentiment": "neg",
+    "normalized_aspect": "performance"
+   },
+   {
+    "aspect_term": "quality",
+    "opinion": "poor",
+    "sentiment": "neg",
+    "normalized_aspect": "build_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 33,
+  "review_id": "59361501728307",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "trimmers_shavers",
+  "text": "দাম হিসেবে অনেক ভালো আপনারা চাইলে অর্ডার দিতে পারেন কোন সমস্যা হলে রিটার্ন এর ব্যবস্থা তো আছেই",
+  "annotations": [
+   {
+    "aspect_term": "price value",
+    "opinion": "very good for price",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "return facility",
+    "opinion": "available",
+    "sentiment": "pos",
+    "normalized_aspect": "return_policy"
+   }
+  ]
+ },
+ {
+  "sample_no": 34,
+  "review_id": "44908454488976",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 4,
+  "category": "rice_cookers",
+  "text": "I have been using this product for 5 months. It's still working very well. You have to be careful otherwise the ceramic coating will be damaged.",
+  "annotations": [
+   {
+    "aspect_term": "durability",
+    "opinion": "5 months working well",
+    "sentiment": "pos",
+    "normalized_aspect": "durability"
+   },
+   {
+    "aspect_term": "ceramic coating",
+    "opinion": "can damage if careless",
+    "sentiment": "neu",
+    "normalized_aspect": "coating_durability"
+   }
+  ]
+ },
+ {
+  "sample_no": 35,
+  "review_id": "57080159461419",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "cctv_cameras",
+  "text": "Price অনুযায়ী ভিডিও কোয়ালিটি এবং সাউন্ড কোয়ালিটি ভালো। তবে একটা সমস্যা হচ্ছে ডেলিভারি পেতে একটু লেইট হলো... তাছাড়া এখন প্রোডাক্ট সংক্রান্ত কোন অভিযোগ নেই। অফিস রুম/ছোট দোকান/ বাসার বাহিরের গেট/ছাদ এর জন্য নিতে পারেন",
+  "annotations": [
+   {
+    "aspect_term": "video quality",
+    "opinion": "good for price",
+    "sentiment": "pos",
+    "normalized_aspect": "video_quality"
+   },
+   {
+    "aspect_term": "sound quality",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "delivery",
+    "opinion": "late",
+    "sentiment": "neg",
+    "normalized_aspect": "delivery_speed"
+   }
+  ]
+ },
+ {
+  "sample_no": 36,
+  "review_id": "58861888877315",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "computer_accessories",
+  "text": "best products in this price, it has rechargeable battery u can charge by mobile charger",
+  "annotations": [
+   {
+    "aspect_term": "price value",
+    "opinion": "best in price",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "rechargeable battery",
+    "opinion": "chargeable by mobile charger",
+    "sentiment": "pos",
+    "normalized_aspect": "charging"
+   }
+  ]
+ },
+ {
+  "sample_no": 37,
+  "review_id": "18066483948045",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "computer_accessories",
+  "text": "The Mouse Pad quality is better than my expectation. Love it.",
+  "annotations": [
+   {
+    "aspect_term": "mouse pad quality",
+    "opinion": "better than expected",
+    "sentiment": "pos",
+    "normalized_aspect": "build_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 38,
+  "review_id": "55146225538405",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 3,
+  "category": "smartwatches",
+  "text": "চার্জে দিলে প্রচুর গরম হয়ে যায় মনে হয় যে ফেটে যাবে এবং এখানে প্রোডাক্ট ইনফর্মেশন এ দেয়া ছিল অ্যামোলেড কিন্তু এটা lcd display...",
+  "annotations": [
+   {
+    "aspect_term": "heating on charge",
+    "opinion": "very hot, fear burst",
+    "sentiment": "neg",
+    "normalized_aspect": "heating"
+   },
+   {
+    "aspect_term": "display type",
+    "opinion": "LCD not AMOLED as listed",
+    "sentiment": "neg",
+    "normalized_aspect": "display_spec_mismatch"
+   }
+  ]
+ },
+ {
+  "sample_no": 39,
+  "review_id": "51819472982318",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "earbuds_headphones",
+  "text": "আলহামদুলিল্লাহ এই বাজেট অনেক ভালো একটা প্রডাক্ট আর সাউন্ড কোয়ালিটি অসাধারণ ❤️❤️❤️মুভি বা গান শোনার জন্য এই বাজেটে বেষ্ট একটা প্রডাক্ট🤗🤗আপনারা চাইলে নিতে পারেন ভালো হবে 🤗❤️‍🩹❤️‍🩹",
+  "annotations": [
+   {
+    "aspect_term": "sound quality",
+    "opinion": "excellent",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "price value",
+    "opinion": "best in budget",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   }
+  ]
+ },
+ {
+  "sample_no": 40,
+  "review_id": "43014501547998",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 5,
+  "category": "earbuds_headphones",
+  "text": "Alhamdulillah onek vlo product sound quality 10/9 sob mile ai rate onek vlo thanks to seller also daraz",
+  "annotations": [
+   {
+    "aspect_term": "sound quality",
+    "opinion": "9/10",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "price value",
+    "opinion": "very good at rate",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   }
+  ]
+ },
+ {
+  "sample_no": 41,
+  "review_id": "58998628482318",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "earbuds_headphones",
+  "text": "I asked a good one,the seller too provide a good one will try to post a follow up later",
+  "annotations": [
+   {
+    "aspect_term": "seller",
+    "opinion": "provided good one",
+    "sentiment": "pos",
+    "normalized_aspect": "seller_service"
+   }
+  ]
+ },
+ {
+  "sample_no": 42,
+  "review_id": "42492893411433",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 2,
+  "category": "neckbands",
+  "text": "Charging backup valo. but sound quality valo na and call a kotha bolar quality ekdom baje .",
+  "annotations": [
+   {
+    "aspect_term": "charging backup",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "battery_backup"
+   },
+   {
+    "aspect_term": "sound quality",
+    "opinion": "not good",
+    "sentiment": "neg",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "call quality",
+    "opinion": "very bad",
+    "sentiment": "neg",
+    "normalized_aspect": "call_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 43,
+  "review_id": "52605438090990",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 5,
+  "category": "trimmers_shavers",
+  "text": "Alhamdulillah valo product peyechi kom bajete er theke valo trimmer paoya jabena. sobai nite paren.",
+  "annotations": [
+   {
+    "aspect_term": "price value",
+    "opinion": "best trimmer in low budget",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   }
+  ]
+ },
+ {
+  "sample_no": 44,
+  "review_id": "59167928026395",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 1,
+  "category": "power_banks_chargers",
+  "text": "Seller sent me a used product. It has scratches all over the front side.",
+  "annotations": [
+   {
+    "aspect_term": "product condition",
+    "opinion": "used, scratches",
+    "sentiment": "neg",
+    "normalized_aspect": "product_condition"
+   }
+  ]
+ },
+ {
+  "sample_no": 45,
+  "review_id": "53194429203359",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 3,
+  "category": "earbuds_headphones",
+  "text": "Not that amazing! Plus I don’t know why my ears were kinda burning while using it,,,😕",
+  "annotations": [
+   {
+    "aspect_term": "comfort",
+    "opinion": "ears burning",
+    "sentiment": "neg",
+    "normalized_aspect": "comfort"
+   },
+   {
+    "aspect_term": "overall",
+    "opinion": "not amazing",
+    "sentiment": "neu",
+    "normalized_aspect": "overall_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 46,
+  "review_id": "55169797275349",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 2,
+  "category": "trimmers_shavers",
+  "text": "ভাই কি বলবো দুঃখের কথা ক্লিপ লাগালে পরে ট্রিমার চলেনা ট্রিমার ঠিক আছে সামনের ইস্ক্রুগুলো ঢিলা প্যাচ আটকাইলে পরেও মাথা নড়বড় করে, যদি ক্লিপগুলো নাই লাগানো যায় তা ক্লিপগুলো দিচ্ছেন কেন? আর উপরের ব্লেডটা সামনের দিকে বের হয়ে থাকে এর কোন সমাধান আছে কি! 30% recommended",
+  "annotations": [
+   {
+    "aspect_term": "clip use",
+    "opinion": "trimmer stops with clip",
+    "sentiment": "neg",
+    "normalized_aspect": "clip_function"
+   },
+   {
+    "aspect_term": "screws",
+    "opinion": "loose",
+    "sentiment": "neg",
+    "normalized_aspect": "build_quality"
+   },
+   {
+    "aspect_term": "head stability",
+    "opinion": "wobbles",
+    "sentiment": "neg",
+    "normalized_aspect": "build_quality"
+   },
+   {
+    "aspect_term": "blade position",
+    "opinion": "protrudes",
+    "sentiment": "neg",
+    "normalized_aspect": "blade_design"
+   }
+  ]
+ },
+ {
+  "sample_no": 47,
+  "review_id": "40395802510016",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 3,
+  "category": "gaming_accessories",
+  "text": "Prodact valo tobe sound kom R pc cable ta hoyto nosto kaj kore na. Tobe phone e cole.",
+  "annotations": [
+   {
+    "aspect_term": "sound",
+    "opinion": "low",
+    "sentiment": "neg",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "pc cable",
+    "opinion": "broken/not working",
+    "sentiment": "neg",
+    "normalized_aspect": "cable_function"
+   },
+   {
+    "aspect_term": "phone use",
+    "opinion": "works",
+    "sentiment": "pos",
+    "normalized_aspect": "compatibility"
+   }
+  ]
+ },
+ {
+  "sample_no": 48,
+  "review_id": "35249053936532",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 1,
+  "category": "home_appliances",
+  "text": "Ami product Oder korsi fan are amake dise 15 taka damer mobile stand ai mobile stander dam ki 397 taka manuser takar kono mullo nay are delivere man are samne product kulsi uni blse daraz theke refund kora gabe ai bole taka neya gache are refund korar por refund cancelled kore dise kau kinben na",
+  "annotations": [
+   {
+    "aspect_term": "wrong product",
+    "opinion": "fan ordered, mobile stand given",
+    "sentiment": "neg",
+    "normalized_aspect": "wrong_product"
+   },
+   {
+    "aspect_term": "refund",
+    "opinion": "cancelled after refund",
+    "sentiment": "neg",
+    "normalized_aspect": "refund_process"
+   },
+   {
+    "aspect_term": "delivery man claim",
+    "opinion": "misled about refund",
+    "sentiment": "neg",
+    "normalized_aspect": "delivery_staff_behaviour"
+   }
+  ]
+ },
+ {
+  "sample_no": 49,
+  "review_id": "28876832036532",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 4,
+  "category": "home_appliances",
+  "text": "ছবিতে যা দেখেছি, তাই পেয়েছি। ভালো প্রোডাক্ট, কিন্তু একটু স্ক্র‍্যাচ ছিল, তাই এক স্টার কম দিলাম। অন্যথায় প্রোডাক্ট ভালো। ধন্যবাদ সেইলরকে।",
+  "annotations": [
+   {
+    "aspect_term": "product match",
+    "opinion": "as pictured",
+    "sentiment": "pos",
+    "normalized_aspect": "product_match"
+   },
+   {
+    "aspect_term": "scratch",
+    "opinion": "slight scratch",
+    "sentiment": "neg",
+    "normalized_aspect": "product_condition"
+   }
+  ]
+ },
+ {
+  "sample_no": 50,
+  "review_id": "23914674276174",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 2,
+  "category": "home_appliances",
+  "text": "dhrr seller ekdom baze😡😡.....koto bar kore bollam blue colour dite dilo beguni ta.....emonki joma dawar poro Ami ask korlam blue dease kina bolse ji 😐😐 buddhi shuddhi nai naki😑😑",
+  "annotations": [
+   {
+    "aspect_term": "colour",
+    "opinion": "blue asked, purple given",
+    "sentiment": "neg",
+    "normalized_aspect": "colour_match"
+   },
+   {
+    "aspect_term": "seller",
+    "opinion": "bad",
+    "sentiment": "neg",
+    "normalized_aspect": "seller_service"
+   }
+  ]
+ },
+ {
+  "sample_no": 51,
+  "review_id": "57331951776174",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "home_appliances",
+  "text": "যেমনটা দেখেছি তেমন ই। কয়েকটা কাপড় আইরন ও করেছি.ভালোই হলো। দেখা যাক একবছর ও ঠিকঠাক যায় নাকি।",
+  "annotations": [
+   {
+    "aspect_term": "product match",
+    "opinion": "as seen",
+    "sentiment": "pos",
+    "normalized_aspect": "product_match"
+   },
+   {
+    "aspect_term": "ironing",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "performance"
+   },
+   {
+    "aspect_term": "durability",
+    "opinion": "wait 1 year",
+    "sentiment": "neu",
+    "normalized_aspect": "durability"
+   }
+  ]
+ },
+ {
+  "sample_no": 52,
+  "review_id": "43216731791770",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "trimmers_shavers",
+  "text": "আলহামদুলিল্লাহ।🥰❤️❤️❤️ এ পর্যন্ত যত প্রোডাক্ট নিয়েছে ইনশাল্লাহ ভালোই দিয়েছে। এই টিমাটাও অনেক ভাল ছিল। প্যাকেটিং থেকে শুরু করে সবকিছু ভালই ছিল। ডেলিভারি ও তিন দিনের মধ্যে পেয়েছি।জিনিস ভিতরে সব ঠিকঠাক ছিল। আপনারা চাইলেই নিতে পারেন অনেক ভালো একটা ট্রিমার।",
+  "annotations": [
+   {
+    "aspect_term": "packaging",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "packaging"
+   },
+   {
+    "aspect_term": "delivery",
+    "opinion": "within 3 days",
+    "sentiment": "pos",
+    "normalized_aspect": "delivery_speed"
+   },
+   {
+    "aspect_term": "product condition",
+    "opinion": "all ok inside",
+    "sentiment": "pos",
+    "normalized_aspect": "product_condition"
+   },
+   {
+    "aspect_term": "seller",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "seller_service"
+   }
+  ]
+ },
+ {
+  "sample_no": 53,
+  "review_id": "55915994693540",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "power_banks_chargers",
+  "text": "এখনো ট্রায় করা হয়নি। আশা করি ভাল কিছু হবে। তবে ক্যাবল টা আরো বড় হলে ভালো হত।।",
+  "annotations": [
+   {
+    "aspect_term": "cable length",
+    "opinion": "should be longer",
+    "sentiment": "neg",
+    "normalized_aspect": "cable_length"
+   },
+   {
+    "aspect_term": "expected quality",
+    "opinion": "hopes good, not tried",
+    "sentiment": "neu",
+    "normalized_aspect": "overall_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 54,
+  "review_id": "43260668354058",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 1,
+  "category": "home_appliances",
+  "text": "2 din ei blender noshto hoye gese. Eto baje product. Akhon kar kache complain korbo.",
+  "annotations": [
+   {
+    "aspect_term": "durability",
+    "opinion": "broke in 2 days",
+    "sentiment": "neg",
+    "normalized_aspect": "durability"
+   },
+   {
+    "aspect_term": "complaint channel",
+    "opinion": "unknown",
+    "sentiment": "neg",
+    "normalized_aspect": "after_sales_service"
+   }
+  ]
+ },
+ {
+  "sample_no": 55,
+  "review_id": "46784457739441",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 1,
+  "category": "home_appliances",
+  "text": "মারাত্মক রকমের আঘাতপ্রাপ্ত পন্য পেয়েছি.... ভিতরে কিছু এক্সেসরিজ পাইনি। সময়ের অভাবে রিটার্ন করতে পারিনি।",
+  "annotations": [
+   {
+    "aspect_term": "product condition",
+    "opinion": "severely damaged",
+    "sentiment": "neg",
+    "normalized_aspect": "product_condition"
+   },
+   {
+    "aspect_term": "accessories",
+    "opinion": "missing inside",
+    "sentiment": "neg",
+    "normalized_aspect": "accessories_included"
+   },
+   {
+    "aspect_term": "return",
+    "opinion": "couldn't due time",
+    "sentiment": "neg",
+    "normalized_aspect": "return_policy"
+   }
+  ]
+ },
+ {
+  "sample_no": 56,
+  "review_id": "46752308791610",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 1,
+  "category": "earbuds_headphones",
+  "text": "Ami ja disilam ta Ashe nai aro kharap ta ashse Ami ae talay aro Valo paitam. dekhaise akta disen arekta..why?",
+  "annotations": [
+   {
+    "aspect_term": "wrong product",
+    "opinion": "different/worse item sent",
+    "sentiment": "neg",
+    "normalized_aspect": "wrong_product"
+   }
+  ]
+ },
+ {
+  "sample_no": 57,
+  "review_id": "59518482084676",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 3,
+  "category": "earbuds_headphones",
+  "text": "valoi asa gaming ar Jonno vub akta better na lettence asa",
+  "annotations": [
+   {
+    "aspect_term": "gaming suitability",
+    "opinion": "not better for gaming",
+    "sentiment": "neg",
+    "normalized_aspect": "gaming_performance"
+   },
+   {
+    "aspect_term": "latency",
+    "opinion": "latency present",
+    "sentiment": "neg",
+    "normalized_aspect": "latency"
+   }
+  ]
+ },
+ {
+  "sample_no": 58,
+  "review_id": "33088926571548",
+  "language": "mixed_bn_en",
+  "lang_group": "mixed",
+  "rating": 4,
+  "category": "gaming_accessories",
+  "text": "৪৮ ঘন্টাও লাগেনি প্রোডাক্ট হাতে পেয়েছি । এখন পর্যন্ত সব ঠিকঠাক মনে হয়েছে, কোন ড্যামেজ খুঁজে পাইনি । সবকিছু ঠিকঠাকই চলছে আপাতত । Delivery system was too fast.",
+  "annotations": [
+   {
+    "aspect_term": "delivery time",
+    "opinion": "<48h",
+    "sentiment": "pos",
+    "normalized_aspect": "delivery_speed"
+   },
+   {
+    "aspect_term": "damage",
+    "opinion": "none found",
+    "sentiment": "pos",
+    "normalized_aspect": "product_condition"
+   },
+   {
+    "aspect_term": "functioning",
+    "opinion": "all ok",
+    "sentiment": "pos",
+    "normalized_aspect": "functionality"
+   }
+  ]
+ },
+ {
+  "sample_no": 59,
+  "review_id": "31956141291574",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "storage_devices",
+  "text": "পেনড্রাইভটা যা চেয়েছি তাই পেয়েছি ধন্যবাদ তার আজকে",
+  "annotations": [
+   {
+    "aspect_term": "product match",
+    "opinion": "got what wanted",
+    "sentiment": "pos",
+    "normalized_aspect": "product_match"
+   }
+  ]
+ },
+ {
+  "sample_no": 60,
+  "review_id": "23114097314162",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 1,
+  "category": "home_appliances",
+  "text": "Colour didn't match. Fan running slow. really disappointed.",
+  "annotations": [
+   {
+    "aspect_term": "colour",
+    "opinion": "didn't match",
+    "sentiment": "neg",
+    "normalized_aspect": "colour_match"
+   },
+   {
+    "aspect_term": "fan speed",
+    "opinion": "slow",
+    "sentiment": "neg",
+    "normalized_aspect": "performance"
+   }
+  ]
+ },
+ {
+  "sample_no": 61,
+  "review_id": "30626357105441",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 3,
+  "category": "home_appliances",
+  "text": "Batas motamuti valoi but onek shobdo hoy ei fan e. Review dekhe order korecilam. May be problem is in the brand.Amake diyeche Sunmoon brand er fan but review e dekhlam jara valo review diyeche tara JY super fan er photo upoload koreche.",
+  "annotations": [
+   {
+    "aspect_term": "airflow",
+    "opinion": "moderate good",
+    "sentiment": "neu",
+    "normalized_aspect": "airflow"
+   },
+   {
+    "aspect_term": "noise",
+    "opinion": "lots of sound",
+    "sentiment": "neg",
+    "normalized_aspect": "noise"
+   },
+   {
+    "aspect_term": "brand mismatch",
+    "opinion": "Sunmoon given vs JY reviews",
+    "sentiment": "neg",
+    "normalized_aspect": "brand_mismatch"
+   }
+  ]
+ },
+ {
+  "sample_no": 62,
+  "review_id": "35657039140306",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 2,
+  "category": "computer_accessories",
+  "text": "কিনলাম ৯৩০ টাকা দিয়ে রাখা হলো ১০০০ টাকা এর মানি কি?",
+  "annotations": [
+   {
+    "aspect_term": "price charged",
+    "opinion": "930 bought, 1000 taken",
+    "sentiment": "neg",
+    "normalized_aspect": "price_charged"
+   }
+  ]
+ },
+ {
+  "sample_no": 63,
+  "review_id": "51580420987458",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 4,
+  "category": "keyboards",
+  "text": "it is a good product but the problem is the letters of the keyboard don't light up so it's hard to see in dark areas. The Build was excellent. keys are reposnesive. colur is perfect overall recommended.",
+  "annotations": [
+   {
+    "aspect_term": "key backlight",
+    "opinion": "letters don't light, hard in dark",
+    "sentiment": "neg",
+    "normalized_aspect": "backlight"
+   },
+   {
+    "aspect_term": "build",
+    "opinion": "excellent",
+    "sentiment": "pos",
+    "normalized_aspect": "build_quality"
+   },
+   {
+    "aspect_term": "keys",
+    "opinion": "responsive",
+    "sentiment": "pos",
+    "normalized_aspect": "key_response"
+   },
+   {
+    "aspect_term": "colour",
+    "opinion": "perfect",
+    "sentiment": "pos",
+    "normalized_aspect": "colour"
+   }
+  ]
+ },
+ {
+  "sample_no": 64,
+  "review_id": "42160264784875",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 4,
+  "category": "computer_accessories",
+  "text": "দাম অনুযায়ী একদম পারফেক্ট। ৫ মাস ধরে ব্যবহার করতেছি। ১৭০ টাকার মাউস এতোদিন ধরে ব্যবহার করতেছি এটাই অনেক। ৬ মাস পরে রিভিউ দিলাম।",
+  "annotations": [
+   {
+    "aspect_term": "price value",
+    "opinion": "perfect for price",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "durability",
+    "opinion": "5-6 months use",
+    "sentiment": "pos",
+    "normalized_aspect": "durability"
+   }
+  ]
+ },
+ {
+  "sample_no": 65,
+  "review_id": "45339849792014",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 2,
+  "category": "neckbands",
+  "text": "i was ordered neck band head phone with charging display but saler give me without charging display. this is not actual product, this is fake product . saler is dishonest.",
+  "annotations": [
+   {
+    "aspect_term": "charging display",
+    "opinion": "missing vs ordered",
+    "sentiment": "neg",
+    "normalized_aspect": "feature_missing"
+   },
+   {
+    "aspect_term": "authenticity",
+    "opinion": "fake product",
+    "sentiment": "neg",
+    "normalized_aspect": "authenticity_spec"
+   },
+   {
+    "aspect_term": "seller honesty",
+    "opinion": "dishonest",
+    "sentiment": "neg",
+    "normalized_aspect": "seller_service"
+   }
+  ]
+ },
+ {
+  "sample_no": 66,
+  "review_id": "45538750847998",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 5,
+  "category": "earbuds_headphones",
+  "text": "Onek valo lagce.jemon base temon sound.charge ektu kom thake.but overall satisfied",
+  "annotations": [
+   {
+    "aspect_term": "bass",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "bass"
+   },
+   {
+    "aspect_term": "sound",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "charge backup",
+    "opinion": "a bit low",
+    "sentiment": "neg",
+    "normalized_aspect": "battery_backup"
+   }
+  ]
+ },
+ {
+  "sample_no": 67,
+  "review_id": "35921242094984",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "routers",
+  "text": "আলহামদুলিল্লাহ সব ঠিকঠাকমতো পেয়েছি ধন্যবাদ সেলার কে 🥰",
+  "annotations": [
+   {
+    "aspect_term": "delivery/product receipt",
+    "opinion": "all ok",
+    "sentiment": "pos",
+    "normalized_aspect": "product_condition"
+   },
+   {
+    "aspect_term": "seller",
+    "opinion": "thanks",
+    "sentiment": "pos",
+    "normalized_aspect": "seller_service"
+   }
+  ]
+ },
+ {
+  "sample_no": 68,
+  "review_id": "56914239878022",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "speakers",
+  "text": "this is very very interesting product. everybody buy this product. this is very good product. this is good,smart,",
+  "annotations": [
+   {
+    "aspect_term": "overall",
+    "opinion": "very good/smart",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 69,
+  "review_id": "40293864301110",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "computer_accessories",
+  "text": "i used it 1 month, It's so good, i recommended it every smart people",
+  "annotations": [
+   {
+    "aspect_term": "durability",
+    "opinion": "1 month good",
+    "sentiment": "pos",
+    "normalized_aspect": "durability"
+   }
+  ]
+ },
+ {
+  "sample_no": 70,
+  "review_id": "54746420699324",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "charging_cables",
+  "text": "Cheapest price in daraz and quality is also good… thank you seller and daraz 😍😍",
+  "annotations": [
+   {
+    "aspect_term": "price",
+    "opinion": "cheapest in Daraz",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "quality",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "build_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 71,
+  "review_id": "54815691703945",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 2,
+  "category": "earbuds_headphones",
+  "text": "charging quality isn't good enough... eka charge hoy na.... hat diye dhore rakhle right side er ta charge hoy!!",
+  "annotations": [
+   {
+    "aspect_term": "charging",
+    "opinion": "not good, one side no charge",
+    "sentiment": "neg",
+    "normalized_aspect": "charging"
+   },
+   {
+    "aspect_term": "charging contact",
+    "opinion": "needs hand hold",
+    "sentiment": "neg",
+    "normalized_aspect": "charging"
+   }
+  ]
+ },
+ {
+  "sample_no": 72,
+  "review_id": "45433044989623",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "trimmers_shavers",
+  "text": "খুব সুন্দর কয়দিন ব্যবহার করে তারপরে আমি কমেন্ট করছি অনেক ভালো পন্য আপনারা চাইলে নিতে পারেনন এত কম দামে এত সুন্দর জিনিস ভাবা যাইনা",
+  "annotations": [
+   {
+    "aspect_term": "looks",
+    "opinion": "beautiful",
+    "sentiment": "pos",
+    "normalized_aspect": "design"
+   },
+   {
+    "aspect_term": "price value",
+    "opinion": "beautiful at low price",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   }
+  ]
+ },
+ {
+  "sample_no": 73,
+  "review_id": "25491202252222",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 4,
+  "category": "home_appliances",
+  "text": "Good product. Also good quality. But plz try to show more co-operation when buyer ask something in chat.",
+  "annotations": [
+   {
+    "aspect_term": "quality",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "build_quality"
+   },
+   {
+    "aspect_term": "seller cooperation in chat",
+    "opinion": "needs more",
+    "sentiment": "neg",
+    "normalized_aspect": "seller_service"
+   }
+  ]
+ },
+ {
+  "sample_no": 74,
+  "review_id": "26108237092038",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 5,
+  "category": "charging_cables",
+  "text": "seller onk valo thik jemne bolsi oi bhabe dise but ami red chaisilam available nah thaka te black tai dise. chaile sobai aii seller thake nite paren.❣️",
+  "annotations": [
+   {
+    "aspect_term": "seller",
+    "opinion": "good, as instructed",
+    "sentiment": "pos",
+    "normalized_aspect": "seller_service"
+   },
+   {
+    "aspect_term": "colour",
+    "opinion": "red wanted, black given",
+    "sentiment": "neg",
+    "normalized_aspect": "colour_match"
+   }
+  ]
+ },
+ {
+  "sample_no": 75,
+  "review_id": "49124958307231",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "speakers",
+  "text": "products was good, sound also best as like mini device.recommended.",
+  "annotations": [
+   {
+    "aspect_term": "sound",
+    "opinion": "best for mini device",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "size",
+    "opinion": "mini",
+    "sentiment": "neu",
+    "normalized_aspect": "size"
+   }
+  ]
+ },
+ {
+  "sample_no": 76,
+  "review_id": "58309263869875",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 1,
+  "category": "trimmers_shavers",
+  "text": "kemon product disen charge daoa matro agun dhorse pore khule dekhi vitore wire sob chira😑",
+  "annotations": [
+   {
+    "aspect_term": "safety",
+    "opinion": "caught fire on charging",
+    "sentiment": "neg",
+    "normalized_aspect": "safety_fire"
+   },
+   {
+    "aspect_term": "internal wire",
+    "opinion": "torn",
+    "sentiment": "neg",
+    "normalized_aspect": "build_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 77,
+  "review_id": "24976651246918",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 1,
+  "category": "neckbands",
+  "text": "aytatooo lenovor original na duplicate. eavabe tokano tik hoynay...",
+  "annotations": [
+   {
+    "aspect_term": "authenticity",
+    "opinion": "duplicate not original Lenovo",
+    "sentiment": "neg",
+    "normalized_aspect": "authenticity_spec"
+   }
+  ]
+ },
+ {
+  "sample_no": 78,
+  "review_id": "58193782502883",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 3,
+  "category": "earbuds_headphones",
+  "text": "সাউন্ড কোয়ালিটি এ্যাভারেজ। তবে কানেকশন এ সমস্যা আছে, একটু পরপর ডিসকানেকটেড হয়ে যায়।",
+  "annotations": [
+   {
+    "aspect_term": "sound quality",
+    "opinion": "average",
+    "sentiment": "neu",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "connection",
+    "opinion": "disconnects repeatedly",
+    "sentiment": "neg",
+    "normalized_aspect": "connectivity"
+   }
+  ]
+ },
+ {
+  "sample_no": 79,
+  "review_id": "46294857667095",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 3,
+  "category": "trimmers_shavers",
+  "text": "এই দামে ভাল ই, আলহামদুলিল্লাহ ❤️ এখন দেখা যাক কতোদিন যায়, আসা করি ভালো হবে।",
+  "annotations": [
+   {
+    "aspect_term": "price value",
+    "opinion": "good at price",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "durability",
+    "opinion": "wait to see",
+    "sentiment": "neu",
+    "normalized_aspect": "durability"
+   }
+  ]
+ },
+ {
+  "sample_no": 80,
+  "review_id": "57975323644575",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "home_appliances",
+  "text": "This the four number order. Product is very good.",
+  "annotations": [
+   {
+    "aspect_term": "overall",
+    "opinion": "very good, 4th order",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 81,
+  "review_id": "37384851506496",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 4,
+  "category": "computer_accessories",
+  "text": "dekhte shei vibe dei but oto Valo na.. gamer Der jonno to nai. cursor movement stable na. emni thikase",
+  "annotations": [
+   {
+    "aspect_term": "looks",
+    "opinion": "vibe",
+    "sentiment": "pos",
+    "normalized_aspect": "design"
+   },
+   {
+    "aspect_term": "gaming suitability",
+    "opinion": "not for gamers",
+    "sentiment": "neg",
+    "normalized_aspect": "gaming_performance"
+   },
+   {
+    "aspect_term": "cursor movement",
+    "opinion": "not stable",
+    "sentiment": "neg",
+    "normalized_aspect": "cursor_stability"
+   }
+  ]
+ },
+ {
+  "sample_no": 82,
+  "review_id": "57151810203778",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 1,
+  "category": "earbuds_headphones",
+  "text": "ফালতু একটা জিনিস।। শুধু মিউজিক হয় কথা হয় না।",
+  "annotations": [
+   {
+    "aspect_term": "call function",
+    "opinion": "music only, no talk",
+    "sentiment": "neg",
+    "normalized_aspect": "call_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 83,
+  "review_id": "48469339548905",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 1,
+  "category": "earbuds_headphones",
+  "text": "sound quality average+. but Battery backup was less than 40 minutes from buds.",
+  "annotations": [
+   {
+    "aspect_term": "sound quality",
+    "opinion": "average+",
+    "sentiment": "neu",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "battery backup",
+    "opinion": "<40 min",
+    "sentiment": "neg",
+    "normalized_aspect": "battery_backup"
+   }
+  ]
+ },
+ {
+  "sample_no": 84,
+  "review_id": "59156956560942",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 3,
+  "category": "drones",
+  "text": "ড্রোনটা হাতে পাওয়ার পরে যা বুঝলাম ড্রোনটা হয়তো সেকেন্ড হ্যান্ড কারো কাছে পাঠানো হয়েছে সে কোন কারনে রিটার্ন করেছে তারপর আমাকে দেওয়া হয়েছে কারণ কিছু কিছু জায়গায় স্ক্র্যাচ পড়া তাই বুঝলাম সেকেন্ড হ্যান্ড হতে পারে কারণ ইনটেক প্রোডাক্টে তো স্প্রেচে থাকবেনা তো দেখি ইউজ করে যদি কোন সমস্যা পাই তাহলে অবশ্যই রিটার্ন করে দিব আপনারা নিলে দেখে বুঝে নিবেন ধন্যবাদ",
+  "annotations": [
+   {
+    "aspect_term": "product condition",
+    "opinion": "scratches, suspected second-hand",
+    "sentiment": "neg",
+    "normalized_aspect": "product_condition"
+   },
+   {
+    "aspect_term": "return intention",
+    "opinion": "will return if problem",
+    "sentiment": "neu",
+    "normalized_aspect": "return_policy"
+   }
+  ]
+ },
+ {
+  "sample_no": 85,
+  "review_id": "35057949786460",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "hair_dryers",
+  "text": "Seems original product. However there is no cool wind option.2 heat settings. But quality of Phillips is excellent.",
+  "annotations": [
+   {
+    "aspect_term": "authenticity",
+    "opinion": "seems original",
+    "sentiment": "pos",
+    "normalized_aspect": "authenticity_spec"
+   },
+   {
+    "aspect_term": "cool wind option",
+    "opinion": "none",
+    "sentiment": "neg",
+    "normalized_aspect": "feature_missing"
+   },
+   {
+    "aspect_term": "heat settings",
+    "opinion": "2 settings",
+    "sentiment": "neu",
+    "normalized_aspect": "heat_settings"
+   },
+   {
+    "aspect_term": "quality",
+    "opinion": "excellent",
+    "sentiment": "pos",
+    "normalized_aspect": "build_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 86,
+  "review_id": "54540985165493",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 2,
+  "category": "charging_cables",
+  "text": "❌33watt Mi turbo charging support kore na 😔❌ ✅10watt and 18watt fast charging support kore only,,,✅ Jara Xiaomi 33watt user tara buy kore somoy r taka nosto korbem na,,,",
+  "annotations": [
+   {
+    "aspect_term": "33W turbo support",
+    "opinion": "not supported",
+    "sentiment": "neg",
+    "normalized_aspect": "charging_compatibility"
+   },
+   {
+    "aspect_term": "10/18W fast charging",
+    "opinion": "supported",
+    "sentiment": "pos",
+    "normalized_aspect": "charging"
+   }
+  ]
+ },
+ {
+  "sample_no": 87,
+  "review_id": "58817964624011",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 2,
+  "category": "home_appliances",
+  "text": "this product is not working properly .after sometime pressing on button it works.",
+  "annotations": [
+   {
+    "aspect_term": "functioning",
+    "opinion": "not working properly, button delay",
+    "sentiment": "neg",
+    "normalized_aspect": "functionality"
+   }
+  ]
+ },
+ {
+  "sample_no": 88,
+  "review_id": "54485586327293",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 1,
+  "category": "keyboards",
+  "text": "আমাকে যেটা দিছে এটা নষ্ট একটা প্রডাক্ট কেউ নিয়েন না ভাইয়া।",
+  "annotations": [
+   {
+    "aspect_term": "product condition",
+    "opinion": "defective",
+    "sentiment": "neg",
+    "normalized_aspect": "product_condition"
+   }
+  ]
+ },
+ {
+  "sample_no": 89,
+  "review_id": "43327197389623",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 3,
+  "category": "trimmers_shavers",
+  "text": "It takes 8+ hours to fully charge for only around 30 minutes of service time.",
+  "annotations": [
+   {
+    "aspect_term": "charging time",
+    "opinion": "8+ hours",
+    "sentiment": "neg",
+    "normalized_aspect": "charging"
+   },
+   {
+    "aspect_term": "service time",
+    "opinion": "~30 min",
+    "sentiment": "neg",
+    "normalized_aspect": "battery_backup"
+   }
+  ]
+ },
+ {
+  "sample_no": 90,
+  "review_id": "52752605476286",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 5,
+  "category": "speakers",
+  "text": "kub balo mal ap nanara sobiy nite parben.💯💯💯💯💯💯💯💯💯💯☺️☺️",
+  "annotations": [
+   {
+    "aspect_term": "overall",
+    "opinion": "very good",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 91,
+  "review_id": "35321364106496",
+  "language": "mixed_bn_en",
+  "lang_group": "mixed",
+  "rating": 5,
+  "category": "computer_accessories",
+  "text": "mouse T-Wolf V6 টা\" অনেক ভালো ছিলো. আপনেরা চাইলে Daraz.থেকে নিতে পারেন\" Daraz কে thank you.",
+  "annotations": [
+   {
+    "aspect_term": "mouse quality",
+    "opinion": "very good",
+    "sentiment": "pos",
+    "normalized_aspect": "build_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 92,
+  "review_id": "56550043750409",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "computer_accessories",
+  "text": "এই দামে এর থেকেও সাইজ পাওয়া যাচ্ছে ৫/১০ টাকা তফাত বেশি, নেওয়ার পর বোকা হলাম।",
+  "annotations": [
+   {
+    "aspect_term": "size for price",
+    "opinion": "bigger available same price",
+    "sentiment": "neg",
+    "normalized_aspect": "size_value"
+   }
+  ]
+ },
+ {
+  "sample_no": 93,
+  "review_id": "56595145970986",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 5,
+  "category": "neckbands",
+  "text": "Good product and charge back up is very good",
+  "annotations": [
+   {
+    "aspect_term": "charge backup",
+    "opinion": "very good",
+    "sentiment": "pos",
+    "normalized_aspect": "battery_backup"
+   },
+   {
+    "aspect_term": "overall",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 94,
+  "review_id": "37742694648045",
+  "language": "mixed_latn_en",
+  "lang_group": "mixed",
+  "rating": 5,
+  "category": "computer_accessories",
+  "text": "delivery fast chilo . size ta ekdom tik 70 cm ×30 cm .. color best .. all good .. ami happy ... but r ektu mota hobe vabchilam",
+  "annotations": [
+   {
+    "aspect_term": "delivery",
+    "opinion": "fast",
+    "sentiment": "pos",
+    "normalized_aspect": "delivery_speed"
+   },
+   {
+    "aspect_term": "size",
+    "opinion": "exact 70x30",
+    "sentiment": "pos",
+    "normalized_aspect": "size"
+   },
+   {
+    "aspect_term": "colour",
+    "opinion": "best",
+    "sentiment": "pos",
+    "normalized_aspect": "colour"
+   },
+   {
+    "aspect_term": "thickness",
+    "opinion": "expected thicker",
+    "sentiment": "neg",
+    "normalized_aspect": "thickness"
+   }
+  ]
+ },
+ {
+  "sample_no": 95,
+  "review_id": "49645705591610",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "earbuds_headphones",
+  "text": "প্রোডাক্ট টা খুবই ভালো। ৩৩২ টাকায় সাউন্ড কোয়ালিটি এবং চার্জ খুবই ভালো। আমি এক সপ্তাহ যাবত রাফ ইউজ করতেছি, চার্জ নিতে খুব কম সময় লাগে। এয়ারপড এ ২-২:৩০ ঘন্টা চলে যায় ৬০% সাউন্ডে। আর কেস এ দুইবার চার্জ দেয়া যায়। প্রোডাক্ট খুবই ভালো নিতে পারেন।",
+  "annotations": [
+   {
+    "aspect_term": "sound quality",
+    "opinion": "very good at 332tk",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "charge",
+    "opinion": "very good",
+    "sentiment": "pos",
+    "normalized_aspect": "battery_backup"
+   },
+   {
+    "aspect_term": "charging time",
+    "opinion": "short",
+    "sentiment": "pos",
+    "normalized_aspect": "charging"
+   },
+   {
+    "aspect_term": "playback time",
+    "opinion": "2-2.5h at 60%",
+    "sentiment": "pos",
+    "normalized_aspect": "battery_backup"
+   },
+   {
+    "aspect_term": "case charges",
+    "opinion": "2 times",
+    "sentiment": "pos",
+    "normalized_aspect": "case_charging"
+   }
+  ]
+ },
+ {
+  "sample_no": 96,
+  "review_id": "53043534991610",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 1,
+  "category": "earbuds_headphones",
+  "text": "headphone ekta cholche arekta cholche eita ki dilen bhai",
+  "annotations": [
+   {
+    "aspect_term": "one earbud",
+    "opinion": "one works other doesn't",
+    "sentiment": "neg",
+    "normalized_aspect": "functionality"
+   }
+  ]
+ },
+ {
+  "sample_no": 97,
+  "review_id": "39137025377612",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 5,
+  "category": "earbuds_headphones",
+  "text": "mashallah onake valo akta product ..2 din a paise",
+  "annotations": [
+   {
+    "aspect_term": "delivery time",
+    "opinion": "2 days",
+    "sentiment": "pos",
+    "normalized_aspect": "delivery_speed"
+   },
+   {
+    "aspect_term": "overall",
+    "opinion": "very good",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   }
+  ]
+ },
+ {
+  "sample_no": 98,
+  "review_id": "59322132688233",
+  "language": "bn",
+  "lang_group": "bn",
+  "rating": 5,
+  "category": "smartwatches",
+  "text": "আলহামদুলিল্লাহ এখন পর্যন্ত ভালোই মনে হচ্ছে। তবে ব্যাটারি বেকাপ কম",
+  "annotations": [
+   {
+    "aspect_term": "overall",
+    "opinion": "good so far",
+    "sentiment": "pos",
+    "normalized_aspect": "overall_quality"
+   },
+   {
+    "aspect_term": "battery backup",
+    "opinion": "low",
+    "sentiment": "neg",
+    "normalized_aspect": "battery_backup"
+   }
+  ]
+ },
+ {
+  "sample_no": 99,
+  "review_id": "51036075112222",
+  "language": "bn_latn",
+  "lang_group": "bn_latn",
+  "rating": 5,
+  "category": "computer_accessories",
+  "text": "An perrfect mouse in budget. khubi bhalo handi ekta mouse ar scroll click shobi smooth r jei jinish ta khub bhalo lagse Delivery system ta, onk taratari product haate paiya gesi. overall Alhamdulillah",
+  "annotations": [
+   {
+    "aspect_term": "price value",
+    "opinion": "perfect in budget",
+    "sentiment": "pos",
+    "normalized_aspect": "price_value"
+   },
+   {
+    "aspect_term": "hand feel",
+    "opinion": "handy",
+    "sentiment": "pos",
+    "normalized_aspect": "comfort"
+   },
+   {
+    "aspect_term": "scroll/click",
+    "opinion": "smooth",
+    "sentiment": "pos",
+    "normalized_aspect": "scroll_click"
+   },
+   {
+    "aspect_term": "delivery",
+    "opinion": "very fast",
+    "sentiment": "pos",
+    "normalized_aspect": "delivery_speed"
+   }
+  ]
+ },
+ {
+  "sample_no": 100,
+  "review_id": "56175710470986",
+  "language": "en",
+  "lang_group": "en",
+  "rating": 2,
+  "category": "neckbands",
+  "text": "sound quality was good but “No charging cable was provided.”",
+  "annotations": [
+   {
+    "aspect_term": "sound quality",
+    "opinion": "good",
+    "sentiment": "pos",
+    "normalized_aspect": "sound"
+   },
+   {
+    "aspect_term": "charging cable",
+    "opinion": "not provided",
+    "sentiment": "neg",
+    "normalized_aspect": "accessories_included"
+   }
+  ]
+ }
+]

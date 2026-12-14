@@ -1,0 +1,225 @@
+sample_no,review_id,language,lang_group,rating,category,aspect_term,opinion,sentiment,normalized_aspect
+1,59130482556084,en,en,3,charging_cables,build,cheaply built/not up to mark,neg,build_quality
+2,32880320480853,bn,bn,1,storage_devices,product delivered,"memory ordered, pendrive given",neg,wrong_product
+2,32880320480853,bn,bn,1,storage_devices,seller care,careless,neg,seller_service
+3,48708295012437,bn_latn,bn_latn,3,home_appliances,runtime,8-9 hours,pos,battery_backup
+3,48708295012437,bn_latn,bn_latn,3,home_appliances,airflow,good,pos,airflow
+3,48708295012437,bn_latn,bn_latn,3,home_appliances,colour,wrong colour given,neg,colour_match
+3,48708295012437,bn_latn,bn_latn,3,home_appliances,size for price,small,neg,size_value
+4,57346230545502,mixed_latn_en,mixed,5,earbuds_headphones,battery backup,low,neg,battery_backup
+4,57346230545502,mixed_latn_en,mixed,5,earbuds_headphones,sound,beast level,pos,sound
+4,57346230545502,mixed_latn_en,mixed,5,earbuds_headphones,bass,beast level,pos,bass
+5,22641264149967,en,en,5,computer_accessories,drag clicking,20 cps,pos,gaming_performance
+6,55677510613868,bn,bn,5,neckbands,packaging,very bad/wrong packet,neg,packaging
+6,55677510613868,bn,bn,5,neckbands,quality,bad,neg,build_quality
+6,55677510613868,bn,bn,5,neckbands,seller reply,bad tone,neg,seller_service
+6,55677510613868,bn,bn,5,neckbands,mic rubber,missing,neg,accessories_included
+7,58117106653832,mixed_bn_en,mixed,1,trimmers_shavers,charging,10h not full,neg,charging
+7,58117106653832,mixed_bn_en,mixed,1,trimmers_shavers,usage time,<10 min,neg,battery_backup
+7,58117106653832,mixed_bn_en,mixed,1,trimmers_shavers,speed,fluctuates,neg,performance_stability
+8,49311850170849,bn_latn,bn_latn,5,earbuds_headphones,product,good,pos,overall_quality
+8,49311850170849,bn_latn,bn_latn,5,earbuds_headphones,delivery boy behaviour,bad,neg,delivery_staff_behaviour
+9,33122059010760,mixed_latn_en,mixed,1,monitors_printers,value,waste of money,neg,price_value
+9,33122059010760,mixed_latn_en,mixed,1,monitors_printers,servicing,no benefit,neg,after_sales_service
+9,33122059010760,mixed_latn_en,mixed,1,monitors_printers,monitor power,doesn't turn on,neg,functionality
+9,33122059010760,mixed_latn_en,mixed,1,monitors_printers,warranty,none/eye wash,neg,warranty
+10,40854966612705,bn,bn,4,computer_accessories,product,very good,pos,overall_quality
+10,40854966612705,bn,bn,4,computer_accessories,delivery time,on time,pos,delivery_speed
+11,59330289203429,bn,bn,2,home_appliances,fitting,can't fit properly,neg,fitting_installation
+12,55943975303688,en,en,3,home_appliances,seller response,very slow,neg,seller_service
+12,55943975303688,en,en,3,home_appliances,delivery,"not delivered, pickup needed",neg,delivery_service
+13,38203084645509,en,en,5,cctv_cameras,product condition,good,pos,product_condition
+13,38203084645509,en,en,5,cctv_cameras,delivery time,short,pos,delivery_speed
+13,38203084645509,en,en,5,cctv_cameras,functioning,working well,pos,functionality
+13,38203084645509,en,en,5,cctv_cameras,invoice,not given,neg,invoice_documentation
+14,53843420375536,bn,bn,3,computer_accessories,response lag,30s then delayed,neg,responsiveness
+14,53843420375536,bn,bn,3,computer_accessories,connection stability,needs USB replug,neg,connectivity
+15,39356409047998,mixed_latn_en,mixed,5,earbuds_headphones,sound,4/5,pos,sound
+15,39356409047998,mixed_latn_en,mixed,5,earbuds_headphones,looks,5/5,pos,design
+15,39356409047998,mixed_latn_en,mixed,5,earbuds_headphones,charging in case,"needs push, else no charge",neg,charging
+15,39356409047998,mixed_latn_en,mixed,5,earbuds_headphones,battery backup,4/5,pos,battery_backup
+16,20229298471580,en,en,4,keyboards,2 key,writes comma,neg,key_function
+16,20229298471580,en,en,4,keyboards,price,good for price,pos,price_value
+17,41760260512437,bn,bn,1,home_appliances,product condition,damaged/defective given,neg,product_condition
+18,54419931549033,bn_latn,bn_latn,5,drones,price,low price amazing,pos,price_value
+18,54419931549033,bn_latn,bn_latn,5,drones,camera quality,ok for price,neu,camera
+18,54419931549033,bn_latn,bn_latn,5,drones,range,150-180m,pos,range
+18,54419931549033,bn_latn,bn_latn,5,drones,stability,100/100 stable,pos,flight_stability
+19,39791377747820,bn,bn,1,speakers,size,very small,neg,size
+19,39791377747820,bn,bn,1,speakers,sound,not good,neg,sound
+19,39791377747820,bn,bn,1,speakers,volume,low,neg,volume
+20,59569329869198,bn,bn,1,earbuds_headphones,price value,okay for price,neu,price_value
+20,59569329869198,bn,bn,1,earbuds_headphones,microphone,disturbance/voice low,neg,microphone
+21,27004262221860,en,en,1,tv_boxes,authenticity/spec,"fake, only 1+4GB",neg,authenticity_spec
+21,27004262221860,en,en,1,tv_boxes,price,overpriced,neg,price_value
+22,50069834602786,bn,bn,2,tv_boxes,overall,good,pos,overall_quality
+22,50069834602786,bn,bn,2,tv_boxes,connection,disconnects sometimes,neg,connectivity
+23,57667201513868,bn,bn,5,neckbands,power on,doesn't turn on,neg,functionality
+23,57667201513868,bn,bn,5,neckbands,charging,doesn't charge,neg,charging
+24,53734179124011,mixed_latn_en,mixed,5,home_appliances,overall,good,pos,overall_quality
+24,53734179124011,mixed_latn_en,mixed,5,home_appliances,heating,gets very hot,neg,heating
+25,50694806008876,bn,bn,4,home_appliances,heat capacity,very good,pos,heating_performance
+25,50694806008876,bn,bn,4,home_appliances,auto shutoff,doesn't stop when hot,neg,safety_auto_off
+26,42597109047998,mixed_latn_en,mixed,4,earbuds_headphones,sound quality,good,pos,sound
+26,42597109047998,mixed_latn_en,mixed,4,earbuds_headphones,touch control,works well,pos,touch_control
+27,38995349710960,en,en,5,smartwatches,delivery,very fast,pos,delivery_speed
+27,38995349710960,en,en,5,smartwatches,price,cheap,pos,price_value
+27,38995349710960,en,en,5,smartwatches,quality,good,pos,build_quality
+28,56571636803429,bn,bn,5,home_appliances,looks/feel,feels cheap,neg,build_quality
+28,56571636803429,bn,bn,5,home_appliances,capacity,2 litre,neu,capacity
+28,56571636803429,bn,bn,5,home_appliances,price value,acceptable for price,neu,price_value
+29,48215898705368,bn_latn,bn_latn,4,speakers,overall,good,pos,overall_quality
+29,48215898705368,bn_latn,bn_latn,4,speakers,stock availability,doubts restock at price,neu,availability
+30,58226664590054,mixed_bn_en,mixed,3,speakers,overall,best product,pos,overall_quality
+31,46563482611023,bn_latn,bn_latn,5,neckbands,durability,4 months good,pos,durability
+31,46563482611023,bn_latn,bn_latn,5,neckbands,price value,very good for price,pos,price_value
+31,46563482611023,bn_latn,bn_latn,5,neckbands,battery,1 day on full charge,pos,battery_backup
+31,46563482611023,bn_latn,bn_latn,5,neckbands,delivery service,not good,neg,delivery_service
+31,46563482611023,bn_latn,bn_latn,5,neckbands,packaging,not good (implied),neg,packaging
+32,45913797886460,en,en,1,hair_dryers,warranty card,missing,neg,warranty
+32,45913797886460,en,en,1,hair_dryers,speed/power,very slow,neg,performance
+32,45913797886460,en,en,1,hair_dryers,quality,poor,neg,build_quality
+33,59361501728307,bn,bn,5,trimmers_shavers,price value,very good for price,pos,price_value
+33,59361501728307,bn,bn,5,trimmers_shavers,return facility,available,pos,return_policy
+34,44908454488976,en,en,4,rice_cookers,durability,5 months working well,pos,durability
+34,44908454488976,en,en,4,rice_cookers,ceramic coating,can damage if careless,neu,coating_durability
+35,57080159461419,bn,bn,5,cctv_cameras,video quality,good for price,pos,video_quality
+35,57080159461419,bn,bn,5,cctv_cameras,sound quality,good,pos,sound
+35,57080159461419,bn,bn,5,cctv_cameras,delivery,late,neg,delivery_speed
+36,58861888877315,en,en,5,computer_accessories,price value,best in price,pos,price_value
+36,58861888877315,en,en,5,computer_accessories,rechargeable battery,chargeable by mobile charger,pos,charging
+37,18066483948045,en,en,5,computer_accessories,mouse pad quality,better than expected,pos,build_quality
+38,55146225538405,bn,bn,3,smartwatches,heating on charge,"very hot, fear burst",neg,heating
+38,55146225538405,bn,bn,3,smartwatches,display type,LCD not AMOLED as listed,neg,display_spec_mismatch
+39,51819472982318,bn,bn,5,earbuds_headphones,sound quality,excellent,pos,sound
+39,51819472982318,bn,bn,5,earbuds_headphones,price value,best in budget,pos,price_value
+40,43014501547998,bn_latn,bn_latn,5,earbuds_headphones,sound quality,9/10,pos,sound
+40,43014501547998,bn_latn,bn_latn,5,earbuds_headphones,price value,very good at rate,pos,price_value
+41,58998628482318,en,en,5,earbuds_headphones,seller,provided good one,pos,seller_service
+42,42492893411433,mixed_latn_en,mixed,2,neckbands,charging backup,good,pos,battery_backup
+42,42492893411433,mixed_latn_en,mixed,2,neckbands,sound quality,not good,neg,sound
+42,42492893411433,mixed_latn_en,mixed,2,neckbands,call quality,very bad,neg,call_quality
+43,52605438090990,bn_latn,bn_latn,5,trimmers_shavers,price value,best trimmer in low budget,pos,price_value
+44,59167928026395,en,en,1,power_banks_chargers,product condition,"used, scratches",neg,product_condition
+45,53194429203359,en,en,3,earbuds_headphones,comfort,ears burning,neg,comfort
+45,53194429203359,en,en,3,earbuds_headphones,overall,not amazing,neu,overall_quality
+46,55169797275349,bn,bn,2,trimmers_shavers,clip use,trimmer stops with clip,neg,clip_function
+46,55169797275349,bn,bn,2,trimmers_shavers,screws,loose,neg,build_quality
+46,55169797275349,bn,bn,2,trimmers_shavers,head stability,wobbles,neg,build_quality
+46,55169797275349,bn,bn,2,trimmers_shavers,blade position,protrudes,neg,blade_design
+47,40395802510016,bn_latn,bn_latn,3,gaming_accessories,sound,low,neg,sound
+47,40395802510016,bn_latn,bn_latn,3,gaming_accessories,pc cable,broken/not working,neg,cable_function
+47,40395802510016,bn_latn,bn_latn,3,gaming_accessories,phone use,works,pos,compatibility
+48,35249053936532,mixed_latn_en,mixed,1,home_appliances,wrong product,"fan ordered, mobile stand given",neg,wrong_product
+48,35249053936532,mixed_latn_en,mixed,1,home_appliances,refund,cancelled after refund,neg,refund_process
+48,35249053936532,mixed_latn_en,mixed,1,home_appliances,delivery man claim,misled about refund,neg,delivery_staff_behaviour
+49,28876832036532,bn,bn,4,home_appliances,product match,as pictured,pos,product_match
+49,28876832036532,bn,bn,4,home_appliances,scratch,slight scratch,neg,product_condition
+50,23914674276174,bn_latn,bn_latn,2,home_appliances,colour,"blue asked, purple given",neg,colour_match
+50,23914674276174,bn_latn,bn_latn,2,home_appliances,seller,bad,neg,seller_service
+51,57331951776174,bn,bn,5,home_appliances,product match,as seen,pos,product_match
+51,57331951776174,bn,bn,5,home_appliances,ironing,good,pos,performance
+51,57331951776174,bn,bn,5,home_appliances,durability,wait 1 year,neu,durability
+52,43216731791770,bn,bn,5,trimmers_shavers,packaging,good,pos,packaging
+52,43216731791770,bn,bn,5,trimmers_shavers,delivery,within 3 days,pos,delivery_speed
+52,43216731791770,bn,bn,5,trimmers_shavers,product condition,all ok inside,pos,product_condition
+52,43216731791770,bn,bn,5,trimmers_shavers,seller,good,pos,seller_service
+53,55915994693540,bn,bn,5,power_banks_chargers,cable length,should be longer,neg,cable_length
+53,55915994693540,bn,bn,5,power_banks_chargers,expected quality,"hopes good, not tried",neu,overall_quality
+54,43260668354058,bn_latn,bn_latn,1,home_appliances,durability,broke in 2 days,neg,durability
+54,43260668354058,bn_latn,bn_latn,1,home_appliances,complaint channel,unknown,neg,after_sales_service
+55,46784457739441,bn,bn,1,home_appliances,product condition,severely damaged,neg,product_condition
+55,46784457739441,bn,bn,1,home_appliances,accessories,missing inside,neg,accessories_included
+55,46784457739441,bn,bn,1,home_appliances,return,couldn't due time,neg,return_policy
+56,46752308791610,bn_latn,bn_latn,1,earbuds_headphones,wrong product,different/worse item sent,neg,wrong_product
+57,59518482084676,bn_latn,bn_latn,3,earbuds_headphones,gaming suitability,not better for gaming,neg,gaming_performance
+57,59518482084676,bn_latn,bn_latn,3,earbuds_headphones,latency,latency present,neg,latency
+58,33088926571548,mixed_bn_en,mixed,4,gaming_accessories,delivery time,<48h,pos,delivery_speed
+58,33088926571548,mixed_bn_en,mixed,4,gaming_accessories,damage,none found,pos,product_condition
+58,33088926571548,mixed_bn_en,mixed,4,gaming_accessories,functioning,all ok,pos,functionality
+59,31956141291574,bn,bn,5,storage_devices,product match,got what wanted,pos,product_match
+60,23114097314162,en,en,1,home_appliances,colour,didn't match,neg,colour_match
+60,23114097314162,en,en,1,home_appliances,fan speed,slow,neg,performance
+61,30626357105441,mixed_latn_en,mixed,3,home_appliances,airflow,moderate good,neu,airflow
+61,30626357105441,mixed_latn_en,mixed,3,home_appliances,noise,lots of sound,neg,noise
+61,30626357105441,mixed_latn_en,mixed,3,home_appliances,brand mismatch,Sunmoon given vs JY reviews,neg,brand_mismatch
+62,35657039140306,bn,bn,2,computer_accessories,price charged,"930 bought, 1000 taken",neg,price_charged
+63,51580420987458,en,en,4,keyboards,key backlight,"letters don't light, hard in dark",neg,backlight
+63,51580420987458,en,en,4,keyboards,build,excellent,pos,build_quality
+63,51580420987458,en,en,4,keyboards,keys,responsive,pos,key_response
+63,51580420987458,en,en,4,keyboards,colour,perfect,pos,colour
+64,42160264784875,bn,bn,4,computer_accessories,price value,perfect for price,pos,price_value
+64,42160264784875,bn,bn,4,computer_accessories,durability,5-6 months use,pos,durability
+65,45339849792014,en,en,2,neckbands,charging display,missing vs ordered,neg,feature_missing
+65,45339849792014,en,en,2,neckbands,authenticity,fake product,neg,authenticity_spec
+65,45339849792014,en,en,2,neckbands,seller honesty,dishonest,neg,seller_service
+66,45538750847998,mixed_latn_en,mixed,5,earbuds_headphones,bass,good,pos,bass
+66,45538750847998,mixed_latn_en,mixed,5,earbuds_headphones,sound,good,pos,sound
+66,45538750847998,mixed_latn_en,mixed,5,earbuds_headphones,charge backup,a bit low,neg,battery_backup
+67,35921242094984,bn,bn,5,routers,delivery/product receipt,all ok,pos,product_condition
+67,35921242094984,bn,bn,5,routers,seller,thanks,pos,seller_service
+68,56914239878022,en,en,5,speakers,overall,very good/smart,pos,overall_quality
+69,40293864301110,en,en,5,computer_accessories,durability,1 month good,pos,durability
+70,54746420699324,en,en,5,charging_cables,price,cheapest in Daraz,pos,price_value
+70,54746420699324,en,en,5,charging_cables,quality,good,pos,build_quality
+71,54815691703945,bn_latn,bn_latn,2,earbuds_headphones,charging,"not good, one side no charge",neg,charging
+71,54815691703945,bn_latn,bn_latn,2,earbuds_headphones,charging contact,needs hand hold,neg,charging
+72,45433044989623,bn,bn,5,trimmers_shavers,looks,beautiful,pos,design
+72,45433044989623,bn,bn,5,trimmers_shavers,price value,beautiful at low price,pos,price_value
+73,25491202252222,en,en,4,home_appliances,quality,good,pos,build_quality
+73,25491202252222,en,en,4,home_appliances,seller cooperation in chat,needs more,neg,seller_service
+74,26108237092038,bn_latn,bn_latn,5,charging_cables,seller,"good, as instructed",pos,seller_service
+74,26108237092038,bn_latn,bn_latn,5,charging_cables,colour,"red wanted, black given",neg,colour_match
+75,49124958307231,en,en,5,speakers,sound,best for mini device,pos,sound
+75,49124958307231,en,en,5,speakers,size,mini,neu,size
+76,58309263869875,bn_latn,bn_latn,1,trimmers_shavers,safety,caught fire on charging,neg,safety_fire
+76,58309263869875,bn_latn,bn_latn,1,trimmers_shavers,internal wire,torn,neg,build_quality
+77,24976651246918,en,en,1,neckbands,authenticity,duplicate not original Lenovo,neg,authenticity_spec
+78,58193782502883,bn,bn,3,earbuds_headphones,sound quality,average,neu,sound
+78,58193782502883,bn,bn,3,earbuds_headphones,connection,disconnects repeatedly,neg,connectivity
+79,46294857667095,bn,bn,3,trimmers_shavers,price value,good at price,pos,price_value
+79,46294857667095,bn,bn,3,trimmers_shavers,durability,wait to see,neu,durability
+80,57975323644575,en,en,5,home_appliances,overall,"very good, 4th order",pos,overall_quality
+81,37384851506496,bn_latn,bn_latn,4,computer_accessories,looks,vibe,pos,design
+81,37384851506496,bn_latn,bn_latn,4,computer_accessories,gaming suitability,not for gamers,neg,gaming_performance
+81,37384851506496,bn_latn,bn_latn,4,computer_accessories,cursor movement,not stable,neg,cursor_stability
+82,57151810203778,bn,bn,1,earbuds_headphones,call function,"music only, no talk",neg,call_quality
+83,48469339548905,en,en,1,earbuds_headphones,sound quality,average+,neu,sound
+83,48469339548905,en,en,1,earbuds_headphones,battery backup,<40 min,neg,battery_backup
+84,59156956560942,bn,bn,3,drones,product condition,"scratches, suspected second-hand",neg,product_condition
+84,59156956560942,bn,bn,3,drones,return intention,will return if problem,neu,return_policy
+85,35057949786460,en,en,5,hair_dryers,authenticity,seems original,pos,authenticity_spec
+85,35057949786460,en,en,5,hair_dryers,cool wind option,none,neg,feature_missing
+85,35057949786460,en,en,5,hair_dryers,heat settings,2 settings,neu,heat_settings
+85,35057949786460,en,en,5,hair_dryers,quality,excellent,pos,build_quality
+86,54540985165493,mixed_latn_en,mixed,2,charging_cables,33W turbo support,not supported,neg,charging_compatibility
+86,54540985165493,mixed_latn_en,mixed,2,charging_cables,10/18W fast charging,supported,pos,charging
+87,58817964624011,en,en,2,home_appliances,functioning,"not working properly, button delay",neg,functionality
+88,54485586327293,bn,bn,1,keyboards,product condition,defective,neg,product_condition
+89,43327197389623,en,en,3,trimmers_shavers,charging time,8+ hours,neg,charging
+89,43327197389623,en,en,3,trimmers_shavers,service time,~30 min,neg,battery_backup
+90,52752605476286,bn_latn,bn_latn,5,speakers,overall,very good,pos,overall_quality
+91,35321364106496,mixed_bn_en,mixed,5,computer_accessories,mouse quality,very good,pos,build_quality
+92,56550043750409,bn,bn,5,computer_accessories,size for price,bigger available same price,neg,size_value
+93,56595145970986,en,en,5,neckbands,charge backup,very good,pos,battery_backup
+93,56595145970986,en,en,5,neckbands,overall,good,pos,overall_quality
+94,37742694648045,mixed_latn_en,mixed,5,computer_accessories,delivery,fast,pos,delivery_speed
+94,37742694648045,mixed_latn_en,mixed,5,computer_accessories,size,exact 70x30,pos,size
+94,37742694648045,mixed_latn_en,mixed,5,computer_accessories,colour,best,pos,colour
+94,37742694648045,mixed_latn_en,mixed,5,computer_accessories,thickness,expected thicker,neg,thickness
+95,49645705591610,bn,bn,5,earbuds_headphones,sound quality,very good at 332tk,pos,sound
+95,49645705591610,bn,bn,5,earbuds_headphones,charge,very good,pos,battery_backup
+95,49645705591610,bn,bn,5,earbuds_headphones,charging time,short,pos,charging
+95,49645705591610,bn,bn,5,earbuds_headphones,playback time,2-2.5h at 60%,pos,battery_backup
+95,49645705591610,bn,bn,5,earbuds_headphones,case charges,2 times,pos,case_charging
+96,53043534991610,bn_latn,bn_latn,1,earbuds_headphones,one earbud,one works other doesn't,neg,functionality
+97,39137025377612,bn_latn,bn_latn,5,earbuds_headphones,delivery time,2 days,pos,delivery_speed
+97,39137025377612,bn_latn,bn_latn,5,earbuds_headphones,overall,very good,pos,overall_quality
+98,59322132688233,bn,bn,5,smartwatches,overall,good so far,pos,overall_quality
+98,59322132688233,bn,bn,5,smartwatches,battery backup,low,neg,battery_backup
+99,51036075112222,bn_latn,bn_latn,5,computer_accessories,price value,perfect in budget,pos,price_value
+99,51036075112222,bn_latn,bn_latn,5,computer_accessories,hand feel,handy,pos,comfort
+99,51036075112222,bn_latn,bn_latn,5,computer_accessories,scroll/click,smooth,pos,scroll_click
+99,51036075112222,bn_latn,bn_latn,5,computer_accessories,delivery,very fast,pos,delivery_speed
+100,56175710470986,en,en,2,neckbands,sound quality,good,pos,sound
+100,56175710470986,en,en,2,neckbands,charging cable,not provided,neg,accessories_included

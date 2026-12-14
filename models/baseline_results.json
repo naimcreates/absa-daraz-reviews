@@ -1,0 +1,1342 @@
+{
+ "data_path": "/home/hatch/workspace/daraz-electronics-reviews/v2.3/reviews_cleaned_v2.3.csv",
+ "rows": 94086,
+ "seed": 42,
+ "split_sizes": {
+  "train": 77418,
+  "val": 8399,
+  "test": 8269
+ },
+ "split_before_exact_dup_drop": {
+  "train": 77418,
+  "test": 9678,
+  "val": 9678
+ },
+ "eval_rows_dropped_exact_dup": 2688,
+ "split_rating_positive_share": {
+  "test": 0.7181,
+  "train": 0.7547,
+  "val": 0.7263
+ },
+ "language_counts": {
+  "bn": 42806,
+  "en": 30404,
+  "bn_latn": 12843,
+  "mixed": 6685,
+  "other/unknown": 1348
+ },
+ "caveat": "Weak labels: sentiment from stars, aspects from keywords. Not gold accuracy.",
+ "tfidf_features": 60000,
+ "sentiment": {
+  "logistic_regression": {
+   "train_seconds": 65.6,
+   "val": {
+    "macro_f1": 0.594,
+    "accuracy": 0.7493,
+    "per_class": {
+     "negative": {
+      "precision": 0.604830421377184,
+      "recall": 0.7324206596141879,
+      "f1-score": 0.6625386996904025,
+      "support": 1607.0
+     },
+     "neutral": {
+      "precision": 0.2233741753063148,
+      "recall": 0.342485549132948,
+      "f1-score": 0.2703936109526526,
+      "support": 692.0
+     },
+     "positive": {
+      "precision": 0.9048590504451038,
+      "recall": 0.7998360655737705,
+      "f1-score": 0.849112426035503,
+      "support": 6100.0
+     },
+     "accuracy": 0.7492558637933088,
+     "macro avg": {
+      "precision": 0.577687882376201,
+      "recall": 0.6249140914403021,
+      "f1-score": 0.5940149122261861,
+      "support": 8399.0
+     },
+     "weighted avg": {
+      "precision": 0.7913058250006236,
+      "recall": 0.7492558637933088,
+      "f1-score": 0.7657337621143326,
+      "support": 8399.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 3793,
+      "macro_f1": 0.5684,
+      "accuracy": 0.7366
+     },
+     "bn_latn": {
+      "n": 1263,
+      "macro_f1": 0.572,
+      "accuracy": 0.6896
+     },
+     "en": {
+      "n": 2488,
+      "macro_f1": 0.6384,
+      "accuracy": 0.7974
+     },
+     "mixed": {
+      "n": 764,
+      "macro_f1": 0.5978,
+      "accuracy": 0.7461
+     },
+     "other/unknown": {
+      "n": 91,
+      "macro_f1": 0.6002,
+      "accuracy": 0.8132
+     }
+    }
+   },
+   "test": {
+    "macro_f1": 0.5806,
+    "accuracy": 0.725,
+    "per_class": {
+     "negative": {
+      "precision": 0.5681818181818182,
+      "recall": 0.7522123893805309,
+      "f1-score": 0.6473724295506473,
+      "support": 1695.0
+     },
+     "neutral": {
+      "precision": 0.215962441314554,
+      "recall": 0.36163522012578614,
+      "f1-score": 0.27042915931804823,
+      "support": 636.0
+     },
+     "positive": {
+      "precision": 0.905241935483871,
+      "recall": 0.7561468507915123,
+      "f1-score": 0.8240044044778858,
+      "support": 5938.0
+     },
+     "accuracy": 0.7249969766598138,
+     "macro avg": {
+      "precision": 0.5631287316600811,
+      "recall": 0.6233314867659431,
+      "f1-score": 0.5806019977821938,
+      "support": 8269.0
+     },
+     "weighted avg": {
+      "precision": 0.7831354344415847,
+      "recall": 0.7249969766598138,
+      "f1-score": 0.7452203854401152,
+      "support": 8269.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 3960,
+      "macro_f1": 0.5549,
+      "accuracy": 0.6992
+     },
+     "bn_latn": {
+      "n": 1215,
+      "macro_f1": 0.5617,
+      "accuracy": 0.6774
+     },
+     "en": {
+      "n": 2343,
+      "macro_f1": 0.6225,
+      "accuracy": 0.7973
+     },
+     "mixed": {
+      "n": 667,
+      "macro_f1": 0.611,
+      "accuracy": 0.7046
+     },
+     "other/unknown": {
+      "n": 84,
+      "macro_f1": 0.6667,
+      "accuracy": 0.7738
+     }
+    }
+   }
+  },
+  "complement_nb": {
+   "train_seconds": 0.2,
+   "val": {
+    "macro_f1": 0.5494,
+    "accuracy": 0.7802,
+    "per_class": {
+     "negative": {
+      "precision": 0.5469635627530365,
+      "recall": 0.8406969508400747,
+      "f1-score": 0.6627422124110866,
+      "support": 1607.0
+     },
+     "neutral": {
+      "precision": 0.2562814070351759,
+      "recall": 0.07369942196531792,
+      "f1-score": 0.11447811447811448,
+      "support": 692.0
+     },
+     "positive": {
+      "precision": 0.8989528795811519,
+      "recall": 0.8444262295081967,
+      "f1-score": 0.8708368554522401,
+      "support": 6100.0
+     },
+     "accuracy": 0.7802119299916657,
+     "macro avg": {
+      "precision": 0.5673992831231214,
+      "recall": 0.5862742007711964,
+      "f1-score": 0.5493523941138138,
+      "support": 8399.0
+     },
+     "weighted avg": {
+      "precision": 0.7786557619308844,
+      "recall": 0.7802119299916657,
+      "f1-score": 0.7687046563664884,
+      "support": 8399.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 3793,
+      "macro_f1": 0.518,
+      "accuracy": 0.7643
+     },
+     "bn_latn": {
+      "n": 1263,
+      "macro_f1": 0.5657,
+      "accuracy": 0.7427
+     },
+     "en": {
+      "n": 2488,
+      "macro_f1": 0.5871,
+      "accuracy": 0.8332
+     },
+     "mixed": {
+      "n": 764,
+      "macro_f1": 0.559,
+      "accuracy": 0.7827
+     },
+     "other/unknown": {
+      "n": 91,
+      "macro_f1": 0.3396,
+      "accuracy": 0.4945
+     }
+    }
+   },
+   "test": {
+    "macro_f1": 0.5415,
+    "accuracy": 0.7532,
+    "per_class": {
+     "negative": {
+      "precision": 0.5145596590909091,
+      "recall": 0.8548672566371681,
+      "f1-score": 0.6424296164930171,
+      "support": 1695.0
+     },
+     "neutral": {
+      "precision": 0.2554112554112554,
+      "recall": 0.09276729559748427,
+      "f1-score": 0.13610149942329874,
+      "support": 636.0
+     },
+     "positive": {
+      "precision": 0.9038682497127537,
+      "recall": 0.7948804311215898,
+      "f1-score": 0.8458781362007168,
+      "support": 5938.0
+     },
+     "accuracy": 0.7531745071955497,
+     "macro avg": {
+      "precision": 0.5579463880716394,
+      "recall": 0.580838327785414,
+      "f1-score": 0.5414697507056775,
+      "support": 8269.0
+     },
+     "weighted avg": {
+      "precision": 0.7741915403791245,
+      "recall": 0.7531745071955497,
+      "f1-score": 0.7495831571349303,
+      "support": 8269.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 3960,
+      "macro_f1": 0.5189,
+      "accuracy": 0.729
+     },
+     "bn_latn": {
+      "n": 1215,
+      "macro_f1": 0.539,
+      "accuracy": 0.707
+     },
+     "en": {
+      "n": 2343,
+      "macro_f1": 0.5884,
+      "accuracy": 0.8382
+     },
+     "mixed": {
+      "n": 667,
+      "macro_f1": 0.5267,
+      "accuracy": 0.7136
+     },
+     "other/unknown": {
+      "n": 84,
+      "macro_f1": 0.4324,
+      "accuracy": 0.5
+     }
+    }
+   }
+  },
+  "linear_svm": {
+   "train_seconds": 18.4,
+   "val": {
+    "macro_f1": 0.5993,
+    "accuracy": 0.7878,
+    "per_class": {
+     "negative": {
+      "precision": 0.6382022471910113,
+      "recall": 0.7069072806471687,
+      "f1-score": 0.6708001180986124,
+      "support": 1607.0
+     },
+     "neutral": {
+      "precision": 0.2711864406779661,
+      "recall": 0.23121387283236994,
+      "f1-score": 0.24960998439937598,
+      "support": 692.0
+     },
+     "positive": {
+      "precision": 0.8825675899817549,
+      "recall": 0.8722950819672131,
+      "f1-score": 0.8774012696842279,
+      "support": 6100.0
+     },
+     "accuracy": 0.7878318847481843,
+     "macro avg": {
+      "precision": 0.5973187592835775,
+      "recall": 0.6034720784822506,
+      "f1-score": 0.5992704573940721,
+      "support": 8399.0
+     },
+     "weighted avg": {
+      "precision": 0.7854404485145627,
+      "recall": 0.7878318847481843,
+      "f1-score": 0.7861475942448659,
+      "support": 8399.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 3793,
+      "macro_f1": 0.5678,
+      "accuracy": 0.777
+     },
+     "bn_latn": {
+      "n": 1263,
+      "macro_f1": 0.5829,
+      "accuracy": 0.7387
+     },
+     "en": {
+      "n": 2488,
+      "macro_f1": 0.6472,
+      "accuracy": 0.8296
+     },
+     "mixed": {
+      "n": 764,
+      "macro_f1": 0.6055,
+      "accuracy": 0.7853
+     },
+     "other/unknown": {
+      "n": 91,
+      "macro_f1": 0.5624,
+      "accuracy": 0.8022
+     }
+    }
+   },
+   "test": {
+    "macro_f1": 0.5828,
+    "accuracy": 0.7627,
+    "per_class": {
+     "negative": {
+      "precision": 0.5926289926289926,
+      "recall": 0.7115044247787611,
+      "f1-score": 0.6466487935656836,
+      "support": 1695.0
+     },
+     "neutral": {
+      "precision": 0.2617801047120419,
+      "recall": 0.2358490566037736,
+      "f1-score": 0.24813895781637718,
+      "support": 636.0
+     },
+     "positive": {
+      "precision": 0.874580462815757,
+      "recall": 0.8337824183226675,
+      "f1-score": 0.8536942839899991,
+      "support": 5938.0
+     },
+     "accuracy": 0.762728262184061,
+     "macro avg": {
+      "precision": 0.5763298533855972,
+      "recall": 0.5937119665684008,
+      "f1-score": 0.58282734512402,
+      "support": 8269.0
+     },
+     "weighted avg": {
+      "precision": 0.7696525670943242,
+      "recall": 0.762728262184061,
+      "f1-score": 0.7646780433665091,
+      "support": 8269.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 3960,
+      "macro_f1": 0.5571,
+      "accuracy": 0.7404
+     },
+     "bn_latn": {
+      "n": 1215,
+      "macro_f1": 0.5558,
+      "accuracy": 0.7177
+     },
+     "en": {
+      "n": 2343,
+      "macro_f1": 0.6367,
+      "accuracy": 0.8297
+     },
+     "mixed": {
+      "n": 667,
+      "macro_f1": 0.5976,
+      "accuracy": 0.7421
+     },
+     "other/unknown": {
+      "n": 84,
+      "macro_f1": 0.6236,
+      "accuracy": 0.7619
+     }
+    }
+   }
+  }
+ },
+ "aspect_rows": 24525,
+ "aspect_label_counts": {
+  "sound": 6303,
+  "bass": 988,
+  "battery": 2106,
+  "camera": 1444,
+  "display": 356,
+  "performance": 3757,
+  "build_quality": 7613,
+  "price_value": 10027,
+  "delivery": 5120,
+  "packaging": 2726,
+  "connectivity": 1134,
+  "comfort_fit": 272,
+  "durability": 1674,
+  "charging": 6704,
+  "service_warranty": 6665
+ },
+ "aspect_split_sizes": {
+  "train": 18701,
+  "val": 2978,
+  "test": 2846
+ },
+ "aspect": {
+  "logistic_regression": {
+   "train_seconds": 49.7,
+   "val": {
+    "macro_f1": 0.9416,
+    "micro_f1": 0.9724,
+    "per_aspect": {
+     "sound": {
+      "precision": 1.0,
+      "recall": 0.9694602272727273,
+      "f1-score": 0.9844933285250631,
+      "support": 1408.0
+     },
+     "bass": {
+      "precision": 0.9847715736040609,
+      "recall": 0.8940092165898618,
+      "f1-score": 0.9371980676328503,
+      "support": 217.0
+     },
+     "battery": {
+      "precision": 1.0,
+      "recall": 0.9606557377049181,
+      "f1-score": 0.979933110367893,
+      "support": 305.0
+     },
+     "camera": {
+      "precision": 1.0,
+      "recall": 0.9210526315789473,
+      "f1-score": 0.958904109589041,
+      "support": 114.0
+     },
+     "display": {
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1-score": 0.967741935483871,
+      "support": 16.0
+     },
+     "performance": {
+      "precision": 0.9960474308300395,
+      "recall": 0.9197080291970803,
+      "f1-score": 0.9563567362428842,
+      "support": 274.0
+     },
+     "build_quality": {
+      "precision": 0.9991701244813278,
+      "recall": 0.9788617886178862,
+      "f1-score": 0.988911704312115,
+      "support": 1230.0
+     },
+     "price_value": {
+      "precision": 0.9923793395427604,
+      "recall": 0.9543973941368078,
+      "f1-score": 0.9730178497301785,
+      "support": 1228.0
+     },
+     "delivery": {
+      "precision": 0.9980952380952381,
+      "recall": 0.9509981851179673,
+      "f1-score": 0.9739776951672863,
+      "support": 551.0
+     },
+     "packaging": {
+      "precision": 1.0,
+      "recall": 0.8918205804749341,
+      "f1-score": 0.9428172942817294,
+      "support": 379.0
+     },
+     "connectivity": {
+      "precision": 0.9774436090225563,
+      "recall": 0.87248322147651,
+      "f1-score": 0.9219858156028369,
+      "support": 149.0
+     },
+     "comfort_fit": {
+      "precision": 0.8823529411764706,
+      "recall": 0.5172413793103449,
+      "f1-score": 0.6521739130434783,
+      "support": 29.0
+     },
+     "durability": {
+      "precision": 0.9818181818181818,
+      "recall": 0.8950276243093923,
+      "f1-score": 0.9364161849710982,
+      "support": 181.0
+     },
+     "charging": {
+      "precision": 0.9959731543624161,
+      "recall": 0.9561855670103093,
+      "f1-score": 0.9756738987508218,
+      "support": 776.0
+     },
+     "service_warranty": {
+      "precision": 0.9943422913719944,
+      "recall": 0.9538670284938942,
+      "f1-score": 0.9736842105263158,
+      "support": 737.0
+     },
+     "micro avg": {
+      "precision": 0.9958586416344561,
+      "recall": 0.9499604951277324,
+      "f1-score": 0.9723682436986116,
+      "support": 7594.0
+     },
+     "macro avg": {
+      "precision": 0.9868262589536698,
+      "recall": 0.9048845740861055,
+      "f1-score": 0.9415523902818308,
+      "support": 7594.0
+     },
+     "weighted avg": {
+      "precision": 0.9956315309789961,
+      "recall": 0.9499604951277324,
+      "f1-score": 0.9719494495005483,
+      "support": 7594.0
+     },
+     "samples avg": {
+      "precision": 0.993899708976942,
+      "recall": 0.9616741748289768,
+      "f1-score": 0.9734703069901386,
+      "support": 7594.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 1421,
+      "macro_f1": 0.9059,
+      "micro_f1": 0.965
+     },
+     "bn_latn": {
+      "n": 307,
+      "macro_f1": 0.8636,
+      "micro_f1": 0.9821
+     },
+     "en": {
+      "n": 871,
+      "macro_f1": 0.9419,
+      "micro_f1": 0.9799
+     },
+     "mixed": {
+      "n": 377,
+      "macro_f1": 0.9307,
+      "micro_f1": 0.9748
+     },
+     "other/unknown": {
+      "n": 2,
+      "macro_f1": 0.2,
+      "micro_f1": 1.0
+     }
+    }
+   },
+   "test": {
+    "macro_f1": 0.9446,
+    "micro_f1": 0.9737,
+    "per_aspect": {
+     "sound": {
+      "precision": 1.0,
+      "recall": 0.9778714436248683,
+      "f1-score": 0.9888119339371337,
+      "support": 949.0
+     },
+     "bass": {
+      "precision": 0.9924242424242424,
+      "recall": 0.8733333333333333,
+      "f1-score": 0.9290780141843972,
+      "support": 150.0
+     },
+     "battery": {
+      "precision": 0.9963636363636363,
+      "recall": 0.9614035087719298,
+      "f1-score": 0.9785714285714285,
+      "support": 285.0
+     },
+     "camera": {
+      "precision": 1.0,
+      "recall": 0.896774193548387,
+      "f1-score": 0.9455782312925171,
+      "support": 155.0
+     },
+     "display": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 36.0
+     },
+     "performance": {
+      "precision": 0.9969512195121951,
+      "recall": 0.9450867052023122,
+      "f1-score": 0.9703264094955489,
+      "support": 346.0
+     },
+     "build_quality": {
+      "precision": 1.0,
+      "recall": 0.9713155291790306,
+      "f1-score": 0.985449071751129,
+      "support": 1011.0
+     },
+     "price_value": {
+      "precision": 0.9906937394247038,
+      "recall": 0.9622021364009861,
+      "f1-score": 0.976240100041684,
+      "support": 1217.0
+     },
+     "delivery": {
+      "precision": 1.0,
+      "recall": 0.9655172413793104,
+      "f1-score": 0.9824561403508771,
+      "support": 493.0
+     },
+     "packaging": {
+      "precision": 0.9888888888888889,
+      "recall": 0.8959731543624161,
+      "f1-score": 0.9401408450704225,
+      "support": 298.0
+     },
+     "connectivity": {
+      "precision": 0.983739837398374,
+      "recall": 0.8832116788321168,
+      "f1-score": 0.9307692307692308,
+      "support": 137.0
+     },
+     "comfort_fit": {
+      "precision": 1.0,
+      "recall": 0.6388888888888888,
+      "f1-score": 0.7796610169491526,
+      "support": 36.0
+     },
+     "durability": {
+      "precision": 0.9953917050691244,
+      "recall": 0.9113924050632911,
+      "f1-score": 0.9515418502202643,
+      "support": 237.0
+     },
+     "charging": {
+      "precision": 0.9980295566502463,
+      "recall": 0.9638439581351094,
+      "f1-score": 0.9806389157792836,
+      "support": 1051.0
+     },
+     "service_warranty": {
+      "precision": 0.9894736842105263,
+      "recall": 0.9563953488372093,
+      "f1-score": 0.9726533628972653,
+      "support": 688.0
+     },
+     "micro avg": {
+      "precision": 0.9957239752285462,
+      "recall": 0.9526026237833263,
+      "f1-score": 0.9736861077067263,
+      "support": 7089.0
+     },
+     "macro avg": {
+      "precision": 0.9954637673294626,
+      "recall": 0.9035473017039458,
+      "f1-score": 0.9446039605635461,
+      "support": 7089.0
+     },
+     "weighted avg": {
+      "precision": 0.9956979425939423,
+      "recall": 0.9526026237833263,
+      "f1-score": 0.9732844501579898,
+      "support": 7089.0
+     },
+     "samples avg": {
+      "precision": 0.9924191848208012,
+      "recall": 0.9620146348537073,
+      "f1-score": 0.9726678435495764,
+      "support": 7089.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 1423,
+      "macro_f1": 0.8733,
+      "micro_f1": 0.9642
+     },
+     "bn_latn": {
+      "n": 296,
+      "macro_f1": 0.8984,
+      "micro_f1": 0.9808
+     },
+     "en": {
+      "n": 797,
+      "macro_f1": 0.9412,
+      "micro_f1": 0.9856
+     },
+     "mixed": {
+      "n": 328,
+      "macro_f1": 0.9587,
+      "micro_f1": 0.9781
+     },
+     "other/unknown": {
+      "n": 2,
+      "macro_f1": 0.1333,
+      "micro_f1": 1.0
+     }
+    }
+   }
+  },
+  "complement_nb": {
+   "train_seconds": 0.2,
+   "val": {
+    "macro_f1": 0.4154,
+    "micro_f1": 0.6765,
+    "per_aspect": {
+     "sound": {
+      "precision": 0.9516310461192351,
+      "recall": 0.6008522727272727,
+      "f1-score": 0.7366129734436221,
+      "support": 1408.0
+     },
+     "bass": {
+      "precision": 0.8888888888888888,
+      "recall": 0.03686635944700461,
+      "f1-score": 0.07079646017699115,
+      "support": 217.0
+     },
+     "battery": {
+      "precision": 1.0,
+      "recall": 0.10163934426229508,
+      "f1-score": 0.18452380952380953,
+      "support": 305.0
+     },
+     "camera": {
+      "precision": 1.0,
+      "recall": 0.07894736842105263,
+      "f1-score": 0.14634146341463414,
+      "support": 114.0
+     },
+     "display": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+     },
+     "performance": {
+      "precision": 0.6703703703703704,
+      "recall": 0.6605839416058394,
+      "f1-score": 0.6654411764705882,
+      "support": 274.0
+     },
+     "build_quality": {
+      "precision": 0.6580779944289693,
+      "recall": 0.7682926829268293,
+      "f1-score": 0.708927231807952,
+      "support": 1230.0
+     },
+     "price_value": {
+      "precision": 0.7792408985282726,
+      "recall": 0.8192182410423453,
+      "f1-score": 0.7987296546248511,
+      "support": 1228.0
+     },
+     "delivery": {
+      "precision": 0.9476923076923077,
+      "recall": 0.558983666061706,
+      "f1-score": 0.7031963470319634,
+      "support": 551.0
+     },
+     "packaging": {
+      "precision": 1.0,
+      "recall": 0.08179419525065963,
+      "f1-score": 0.15121951219512195,
+      "support": 379.0
+     },
+     "connectivity": {
+      "precision": 1.0,
+      "recall": 0.03355704697986577,
+      "f1-score": 0.06493506493506493,
+      "support": 149.0
+     },
+     "comfort_fit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 29.0
+     },
+     "durability": {
+      "precision": 0.9,
+      "recall": 0.34806629834254144,
+      "f1-score": 0.50199203187251,
+      "support": 181.0
+     },
+     "charging": {
+      "precision": 0.8,
+      "recall": 0.7010309278350515,
+      "f1-score": 0.7472527472527473,
+      "support": 776.0
+     },
+     "service_warranty": {
+      "precision": 0.8493150684931506,
+      "recall": 0.6729986431478969,
+      "f1-score": 0.7509462528387585,
+      "support": 737.0
+     },
+     "micro avg": {
+      "precision": 0.79449378330373,
+      "recall": 0.5890176455096129,
+      "f1-score": 0.676497277676951,
+      "support": 7594.0
+     },
+     "macro avg": {
+      "precision": 0.763014438301413,
+      "recall": 0.36418873253669065,
+      "f1-score": 0.41539431503924096,
+      "support": 7594.0
+     },
+     "weighted avg": {
+      "precision": 0.8377185023524516,
+      "recall": 0.5890176455096129,
+      "f1-score": 0.6372468745783785,
+      "support": 7594.0
+     },
+     "samples avg": {
+      "precision": 0.7857846429370943,
+      "recall": 0.6525701948972601,
+      "f1-score": 0.6728098798448026,
+      "support": 7594.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 1421,
+      "macro_f1": 0.3323,
+      "micro_f1": 0.6455
+     },
+     "bn_latn": {
+      "n": 307,
+      "macro_f1": 0.3457,
+      "micro_f1": 0.7434
+     },
+     "en": {
+      "n": 871,
+      "macro_f1": 0.3865,
+      "micro_f1": 0.6981
+     },
+     "mixed": {
+      "n": 377,
+      "macro_f1": 0.3628,
+      "micro_f1": 0.6795
+     },
+     "other/unknown": {
+      "n": 2,
+      "macro_f1": 0.2,
+      "micro_f1": 1.0
+     }
+    }
+   },
+   "test": {
+    "macro_f1": 0.4384,
+    "micro_f1": 0.6855,
+    "per_aspect": {
+     "sound": {
+      "precision": 0.8924558587479936,
+      "recall": 0.5858798735511064,
+      "f1-score": 0.7073791348600509,
+      "support": 949.0
+     },
+     "bass": {
+      "precision": 1.0,
+      "recall": 0.013333333333333334,
+      "f1-score": 0.02631578947368421,
+      "support": 150.0
+     },
+     "battery": {
+      "precision": 1.0,
+      "recall": 0.11228070175438597,
+      "f1-score": 0.20189274447949526,
+      "support": 285.0
+     },
+     "camera": {
+      "precision": 1.0,
+      "recall": 0.09032258064516129,
+      "f1-score": 0.16568047337278108,
+      "support": 155.0
+     },
+     "display": {
+      "precision": 1.0,
+      "recall": 0.027777777777777776,
+      "f1-score": 0.05405405405405406,
+      "support": 36.0
+     },
+     "performance": {
+      "precision": 0.7668539325842697,
+      "recall": 0.7890173410404624,
+      "f1-score": 0.7777777777777778,
+      "support": 346.0
+     },
+     "build_quality": {
+      "precision": 0.6199677938808373,
+      "recall": 0.76162215628091,
+      "f1-score": 0.6835330670217488,
+      "support": 1011.0
+     },
+     "price_value": {
+      "precision": 0.8084415584415584,
+      "recall": 0.8184059161873459,
+      "f1-score": 0.8133932217231523,
+      "support": 1217.0
+     },
+     "delivery": {
+      "precision": 0.9736842105263158,
+      "recall": 0.5253549695740365,
+      "f1-score": 0.6824769433465085,
+      "support": 493.0
+     },
+     "packaging": {
+      "precision": 1.0,
+      "recall": 0.10067114093959731,
+      "f1-score": 0.18292682926829268,
+      "support": 298.0
+     },
+     "connectivity": {
+      "precision": 1.0,
+      "recall": 0.08029197080291971,
+      "f1-score": 0.14864864864864866,
+      "support": 137.0
+     },
+     "comfort_fit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 36.0
+     },
+     "durability": {
+      "precision": 0.9310344827586207,
+      "recall": 0.45569620253164556,
+      "f1-score": 0.6118980169971672,
+      "support": 237.0
+     },
+     "charging": {
+      "precision": 0.8619909502262444,
+      "recall": 0.725023786869648,
+      "f1-score": 0.7875968992248062,
+      "support": 1051.0
+     },
+     "service_warranty": {
+      "precision": 0.8560311284046692,
+      "recall": 0.6395348837209303,
+      "f1-score": 0.7321131447587355,
+      "support": 688.0
+     },
+     "micro avg": {
+      "precision": 0.7991733984595153,
+      "recall": 0.6000846381718155,
+      "f1-score": 0.6854656783757654,
+      "support": 7089.0
+     },
+     "macro avg": {
+      "precision": 0.8473639943713673,
+      "recall": 0.38168084233395067,
+      "f1-score": 0.43837911633379356,
+      "support": 7089.0
+     },
+     "weighted avg": {
+      "precision": 0.8434922104805147,
+      "recall": 0.6000846381718155,
+      "f1-score": 0.6486521116335243,
+      "support": 7089.0
+     },
+     "samples avg": {
+      "precision": 0.790237760599672,
+      "recall": 0.6596122098406005,
+      "f1-score": 0.6802050218072706,
+      "support": 7089.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 1423,
+      "macro_f1": 0.3547,
+      "micro_f1": 0.6752
+     },
+     "bn_latn": {
+      "n": 296,
+      "macro_f1": 0.3591,
+      "micro_f1": 0.6667
+     },
+     "en": {
+      "n": 797,
+      "macro_f1": 0.4232,
+      "micro_f1": 0.7103
+     },
+     "mixed": {
+      "n": 328,
+      "macro_f1": 0.412,
+      "micro_f1": 0.6844
+     },
+     "other/unknown": {
+      "n": 2,
+      "macro_f1": 0.1333,
+      "micro_f1": 1.0
+     }
+    }
+   }
+  },
+  "linear_svm": {
+   "train_seconds": 3.1,
+   "val": {
+    "macro_f1": 0.9353,
+    "micro_f1": 0.9777,
+    "per_aspect": {
+     "sound": {
+      "precision": 1.0,
+      "recall": 0.9723011363636364,
+      "f1-score": 0.9859560676989557,
+      "support": 1408.0
+     },
+     "bass": {
+      "precision": 0.9948717948717949,
+      "recall": 0.8940092165898618,
+      "f1-score": 0.941747572815534,
+      "support": 217.0
+     },
+     "battery": {
+      "precision": 1.0,
+      "recall": 0.9442622950819672,
+      "f1-score": 0.9713322091062394,
+      "support": 305.0
+     },
+     "camera": {
+      "precision": 1.0,
+      "recall": 0.9122807017543859,
+      "f1-score": 0.9541284403669725,
+      "support": 114.0
+     },
+     "display": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 16.0
+     },
+     "performance": {
+      "precision": 1.0,
+      "recall": 0.9525547445255474,
+      "f1-score": 0.9757009345794393,
+      "support": 274.0
+     },
+     "build_quality": {
+      "precision": 0.9991742361684558,
+      "recall": 0.983739837398374,
+      "f1-score": 0.991396968455551,
+      "support": 1230.0
+     },
+     "price_value": {
+      "precision": 0.99748322147651,
+      "recall": 0.9682410423452769,
+      "f1-score": 0.9826446280991735,
+      "support": 1228.0
+     },
+     "delivery": {
+      "precision": 1.0,
+      "recall": 0.9637023593466425,
+      "f1-score": 0.9815157116451017,
+      "support": 551.0
+     },
+     "packaging": {
+      "precision": 1.0,
+      "recall": 0.9076517150395779,
+      "f1-score": 0.9515905947441217,
+      "support": 379.0
+     },
+     "connectivity": {
+      "precision": 1.0,
+      "recall": 0.8657718120805369,
+      "f1-score": 0.9280575539568345,
+      "support": 149.0
+     },
+     "comfort_fit": {
+      "precision": 0.8666666666666667,
+      "recall": 0.4482758620689655,
+      "f1-score": 0.5909090909090909,
+      "support": 29.0
+     },
+     "durability": {
+      "precision": 0.9939759036144579,
+      "recall": 0.9116022099447514,
+      "f1-score": 0.9510086455331412,
+      "support": 181.0
+     },
+     "charging": {
+      "precision": 0.9986737400530504,
+      "recall": 0.970360824742268,
+      "f1-score": 0.984313725490196,
+      "support": 776.0
+     },
+     "service_warranty": {
+      "precision": 1.0,
+      "recall": 0.9633649932157394,
+      "f1-score": 0.9813407049067036,
+      "support": 737.0
+     },
+     "micro avg": {
+      "precision": 0.9987639060568603,
+      "recall": 0.9575981037661312,
+      "f1-score": 0.9777478991596639,
+      "support": 7594.0
+     },
+     "macro avg": {
+      "precision": 0.9900563708567292,
+      "recall": 0.893874583366502,
+      "f1-score": 0.9352523803633275,
+      "support": 7594.0
+     },
+     "weighted avg": {
+      "precision": 0.9985244508975838,
+      "recall": 0.9575981037661312,
+      "f1-score": 0.9772014216399841,
+      "support": 7594.0
+     },
+     "samples avg": {
+      "precision": 0.9960991717036042,
+      "recall": 0.9664751467471414,
+      "f1-score": 0.977603448716768,
+      "support": 7594.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 1421,
+      "macro_f1": 0.8867,
+      "micro_f1": 0.9697
+     },
+     "bn_latn": {
+      "n": 307,
+      "macro_f1": 0.8722,
+      "micro_f1": 0.9881
+     },
+     "en": {
+      "n": 871,
+      "macro_f1": 0.9398,
+      "micro_f1": 0.9832
+     },
+     "mixed": {
+      "n": 377,
+      "macro_f1": 0.9506,
+      "micro_f1": 0.9863
+     },
+     "other/unknown": {
+      "n": 2,
+      "macro_f1": 0.2,
+      "micro_f1": 1.0
+     }
+    }
+   },
+   "test": {
+    "macro_f1": 0.9454,
+    "micro_f1": 0.9788,
+    "per_aspect": {
+     "sound": {
+      "precision": 1.0,
+      "recall": 0.9831401475237092,
+      "f1-score": 0.9914984059511158,
+      "support": 949.0
+     },
+     "bass": {
+      "precision": 1.0,
+      "recall": 0.8466666666666667,
+      "f1-score": 0.9169675090252708,
+      "support": 150.0
+     },
+     "battery": {
+      "precision": 1.0,
+      "recall": 0.9508771929824561,
+      "f1-score": 0.9748201438848921,
+      "support": 285.0
+     },
+     "camera": {
+      "precision": 1.0,
+      "recall": 0.9096774193548387,
+      "f1-score": 0.9527027027027027,
+      "support": 155.0
+     },
+     "display": {
+      "precision": 1.0,
+      "recall": 0.7222222222222222,
+      "f1-score": 0.8387096774193549,
+      "support": 36.0
+     },
+     "performance": {
+      "precision": 1.0,
+      "recall": 0.9595375722543352,
+      "f1-score": 0.9793510324483776,
+      "support": 346.0
+     },
+     "build_quality": {
+      "precision": 1.0,
+      "recall": 0.9782393669634025,
+      "f1-score": 0.989,
+      "support": 1011.0
+     },
+     "price_value": {
+      "precision": 0.9966273187183811,
+      "recall": 0.971240755957272,
+      "f1-score": 0.9837702871410736,
+      "support": 1217.0
+     },
+     "delivery": {
+      "precision": 1.0,
+      "recall": 0.9716024340770791,
+      "f1-score": 0.98559670781893,
+      "support": 493.0
+     },
+     "packaging": {
+      "precision": 1.0,
+      "recall": 0.9228187919463087,
+      "f1-score": 0.9598603839441536,
+      "support": 298.0
+     },
+     "connectivity": {
+      "precision": 1.0,
+      "recall": 0.8978102189781022,
+      "f1-score": 0.9461538461538461,
+      "support": 137.0
+     },
+     "comfort_fit": {
+      "precision": 1.0,
+      "recall": 0.5833333333333334,
+      "f1-score": 0.7368421052631579,
+      "support": 36.0
+     },
+     "durability": {
+      "precision": 0.995475113122172,
+      "recall": 0.9282700421940928,
+      "f1-score": 0.9606986899563319,
+      "support": 237.0
+     },
+     "charging": {
+      "precision": 0.9990205680705191,
+      "recall": 0.9705042816365367,
+      "f1-score": 0.9845559845559846,
+      "support": 1051.0
+     },
+     "service_warranty": {
+      "precision": 0.996996996996997,
+      "recall": 0.9651162790697675,
+      "f1-score": 0.9807976366322009,
+      "support": 688.0
+     },
+     "micro avg": {
+      "precision": 0.9988254294523565,
+      "recall": 0.9596558047679503,
+      "f1-score": 0.9788489208633093,
+      "support": 7089.0
+     },
+     "macro avg": {
+      "precision": 0.9992079997938712,
+      "recall": 0.9040704483440083,
+      "f1-score": 0.9454216741931596,
+      "support": 7089.0
+     },
+     "weighted avg": {
+      "precision": 0.9988330652653792,
+      "recall": 0.9596558047679503,
+      "f1-score": 0.9783433327642855,
+      "support": 7089.0
+     },
+     "samples avg": {
+      "precision": 0.9958713984539704,
+      "recall": 0.9680018739751699,
+      "f1-score": 0.9783978787668177,
+      "support": 7089.0
+     }
+    },
+    "per_language": {
+     "bn": {
+      "n": 1423,
+      "macro_f1": 0.8745,
+      "micro_f1": 0.9695
+     },
+     "bn_latn": {
+      "n": 296,
+      "macro_f1": 0.9029,
+      "micro_f1": 0.9847
+     },
+     "en": {
+      "n": 797,
+      "macro_f1": 0.9598,
+      "micro_f1": 0.9901
+     },
+     "mixed": {
+      "n": 328,
+      "macro_f1": 0.9507,
+      "micro_f1": 0.9853
+     },
+     "other/unknown": {
+      "n": 2,
+      "macro_f1": 0.1333,
+      "micro_f1": 1.0
+     }
+    }
+   }
+  }
+ },
+ "total_seconds": 157.7
+}

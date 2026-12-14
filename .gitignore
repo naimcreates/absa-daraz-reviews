@@ -1,0 +1,32 @@
+# Secrets & credentials — never commit
+.env
+*.env
+credentials*
+*secret*
+*.pem
+*.key
+id_rsa*
+
+# Large data files (full CSV lives inside the zip / on Drive)
+reviews_cleaned_*.csv
+reviews_cleaned_*.parquet
+raw_reviews.jsonl
+reviews_raw.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Model checkpoints (kept on Google Drive)
+checkpoints/
+models/absa_model/
+*.bin
+*.safetensors
