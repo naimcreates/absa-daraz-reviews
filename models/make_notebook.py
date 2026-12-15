@@ -5,21 +5,20 @@ def md(s): return {"cell_type":"markdown","metadata":{},"source":s.strip().split
 def code(s): return {"cell_type":"code","execution_count":None,"metadata":{},"outputs":[],"source":s.strip().splitlines(True)}
 
 cells = [
-md("""# ABSA Baselines First — Daraz Reviews V2.4 (V2.2 schema) (Multilingual)
+md("""# ABSA Baselines — Daraz Reviews V2.4 (Multilingual)
 ### Final-year project: aspect-based sentiment analysis, Bangla + English + Banglish
 
-**Order of work (co-supervisor direction): small baseline models FIRST, transformer after.**
+This notebook trains baseline models first, followed by a transformer model.
 
-> ⚠️ **Weak-label honesty:** there are **no gold (human) labels yet**. Sentiment labels come from star ratings (4–5★ positive, 3★ neutral, 1–2★ negative) and aspect labels from a keyword lexicon. Baseline F1 therefore partly measures "the model copied the keyword/star rule", not true understanding. It is a working pipeline + demo milestone. Paper-grade numbers need the gold annotation step at the end.
-
-> বাংলা: প্রথমে ছোট baseline মডেল, তারপর transformer। লেবেলগুলো এখন weak (star + keyword দিয়ে বানানো), gold না — এই কথাটা madam-কে পরিষ্কার করে বলবে।"""),
-md("""## 0. Environment setup — FIRST, before anything (আগে environment একদম ঠিকভাবে ready)
-Run this whole section first. Do not run training cells until the smoke test at the end of Section 3 prints **SMOKE TEST PASSED**.
-Checklist: pinned packages → version printout → seeds fixed → GPU check → Drive folders → dataset verified."""),
+**Note on labels:** Gold (human) labels are not yet available. Sentiment labels are derived from star ratings (4–5★ positive, 3★ neutral, 1–2★ negative) and aspect labels from a keyword lexicon. Reported scores are therefore measured against weak labels and should be interpreted accordingly.
+"""),
+md("""## 0. Environment setup
+Run this section first. Training cells should be run only after the smoke test in Section 3.5 passes.
+Steps: pinned packages, version check, fixed seeds, GPU check, Drive folders, dataset verification."""),
 code("""# --- 0.1 Pinned installs (same versions every run = reproducible results) ---
 !pip install -q "scikit-learn==1.10.0" "pandas==3.1.2" "numpy==2.5.5" "transformers==4.57.3" "accelerate==1.12.0"
 # If a pin is unavailable in your Colab runtime, remove that ==version and re-run;
-# the version printout below is what you report to madam either way."""),
+# the version printout below records the environment used for the results."""),
 code("""# --- 0.2 Versions + seeds + GPU check ---
 import sys, random
 import numpy as np, pandas as pd, sklearn, torch, transformers
@@ -76,9 +75,9 @@ assert len(df) == EXPECTED_ROWS, f"Row count {len(df)} != expected {EXPECTED_ROW
 assert df["review_text_cleaned"].notna().all()
 print(f"Dataset verified: {len(df)} rows, {len(df.columns)} columns, all required columns present.")
 df[["review_text_cleaned", "rating", "language_v2", "is_multi_aspect_candidate"]].head(5)"""),
-md("""## 2. Quick look — rating skew + languages (multilingual!)
-About 75% of reviews are 4–5★, so accuracy alone will lie; we use class weighting and macro-F1.
-Languages: `bn` (Bangla script), `en`, `bn_latn` (Banglish), `mixed_*`. We report F1 **per language** so a model that only works in English cannot hide."""),
+md("""## 2. Dataset overview — rating distribution and languages
+About 75% of reviews are rated 4–5★, so class weighting and macro-F1 are used instead of accuracy alone.
+Languages: `bn` (Bangla script), `en` (English), `bn_latn` (Banglish), `mixed_*`. Results are reported per language."""),
 code("""print(df["rating"].value_counts().sort_index())
 print(df["language_v2"].value_counts())
 print("Multi-aspect candidates:", int(df["is_multi_aspect_candidate"].sum()))"""),
@@ -149,7 +148,7 @@ keep = Y.sum(axis=1) >= 1
 cand, Y = cand[keep].reset_index(drop=True), Y[keep]
 print("Aspect training rows:", len(cand))
 print(pd.Series(Y.sum(axis=0), index=ASPECTS).sort_values(ascending=False))"""),
-md("""## 3.5 Smoke test — MUST PASS before training (এটা pass না হলে সামনে যাবে না)"""),
+md("""## 3.5 Smoke test"""),
 code("""# --- Smoke test: tokenizer, split leakage, labels, tiny end-to-end train ---
 import re as _re
 assert _re.findall(r"[\\u0980-\\u09FF]+|[A-Za-z]+", "ব্যাটারি ব্যাকআপ ভালো sound valo") == ["ব্যাটারি", "ব্যাকআপ", "ভালো", "sound", "valo"], "Bangla tokenizer broken"
@@ -221,8 +220,8 @@ for name, clf in aspect_models.items():
     print(f"\\n=== ASPECT {name} — TEST macroF1={f1_score(Yc['test'], pred, average='macro', zero_division=0):.4f} microF1={f1_score(Yc['test'], pred, average='micro', zero_division=0):.4f}")
     print(classification_report(Yc["test"], pred, target_names=ASPECTS, zero_division=0))
     print("Per-language (test):"); per_language_aspect(cand.loc[idx["test"]], Yc["test"], pred)"""),
-md("""📸 **Screenshot for madam:** the two TEST tables above (sentiment + aspect, with per-language lines).
-Remember to say: weak labels, group-disjoint split, per-language breakdown included."""),
+md("""### Baseline results
+The tables above report test-set sentiment and aspect results, including per-language breakdowns, measured against weak labels with a group-disjoint split."""),
 md("""## 5. Transformer — XLM-RoBERTa-base (multilingual)
 Why XLM-R and not BanglaBERT: data is ~45% Bangla script, ~33% English, rest Banglish/mixed. XLM-R was pre-trained on 100 languages including Bangla and handles code-mixing; BanglaBERT is Bangla-script only. Comparing both later is a good paper experiment (one-line model-name swap).
 Trains on multi-aspect candidates with the 15 weak aspect labels. Needs T4 GPU."""),
@@ -296,7 +295,7 @@ md("""## 8. Save model"""),
 code("""SAVE_DIR = "/content/drive/MyDrive/absa/models/absa_model" if USE_DRIVE else "./absa_model"
 model.save_pretrained(SAVE_DIR); tokenizer.save_pretrained(SAVE_DIR)
 print("Saved to", SAVE_DIR)"""),
-md("""## 9. Next steps (paper path)
+md("""## 9. Next steps
 1. **Gold annotation:** hand-label ~1,500–2,000 stratified reviews (aspect + per-aspect sentiment); double-annotate 200 for Cohen's kappa.
 2. Evaluate weak-trained models on gold test; fine-tune on gold train.
 3. Compare XLM-R vs BanglaBERT; per-language results in every table.
