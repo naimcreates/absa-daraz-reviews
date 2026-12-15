@@ -2,7 +2,7 @@
 
 **Final-year project · CSE, United International University (UIU)**
 **Status:** Dataset V2.4 complete · Baselines + XLM-RoBERTa trained · Human (gold) annotation next
-**Repository visibility:** 🔒 Private — dataset license/release is pending supervisor decision. Please do not redistribute.
+**Access:** Shared for project review. Dataset license/release is pending supervisor decision; please do not redistribute.
 
 ---
 
@@ -105,7 +105,7 @@ Full report: [`annotation/dynamic-aspect-pilot/EXPERIMENT_REPORT.md`](annotation
 
 Blank workbooks for **6 annotators** are ready in [`annotation/human-annotation/`](annotation/human-annotation/): all 100 pilot reviews assigned, 20 double-annotated independently for agreement measurement, star ratings and AI predictions hidden, sentiment/aspect-type dropdowns, and a Bengali guideline with explicit vs. implicit aspect examples. Annotation fields are blank — no human labels exist yet.
 
-> 🔒 `annotation/ai-reference-private/` holds AI-generated pilot labels for later comparison only. **Do not share it with annotators** — annotation must stay independent.
+> `annotation/ai-reference-private/` holds AI-generated pilot labels for later comparison only; annotators should not use it, so annotation stays independent.
 
 **Planned path:** pilot annotation → agreement check → gold set of 1,500–2,000 reviews (LLM pre-label + human verification) → fine-tune XLM-RoBERTa on gold → report gold-based metrics against the baselines. Final direction follows the co-supervisor's guideline (options in the [supervisor report](docs/supervisor-report.md)).
 
@@ -154,7 +154,7 @@ python models/run_baselines.py
 ├── annotation/
 │   ├── dynamic-aspect-pilot/                100-review pilot + experiment report
 │   ├── human-annotation/                    6 blank annotator workbooks + Bengali guideline
-│   └── ai-reference-private/                🔒 AI pilot labels — do not share with annotators
+│   └── ai-reference-private/                AI pilot labels — not for annotator use
 └── scripts/
     ├── scrape_daraz_reviews.py              collection
     ├── clean_dataset.py · fix_dataset.py    cleaning
@@ -173,7 +173,7 @@ python models/run_baselines.py
 
 ## License
 
-**Not yet decided.** This repository is private and the dataset must not be redistributed until the co-supervisor decides on licensing/release (private project-only vs. research release with terms). Review text originates from Daraz Bangladesh public review pages; collection was rate-limited with no login or access-control bypass.
+**Not yet decided.** The dataset must not be redistributed until the co-supervisor decides on licensing/release (project-only use vs. research release with terms). Review text originates from Daraz Bangladesh public review pages; collection was rate-limited with no login or access-control bypass.
 
 ---
 

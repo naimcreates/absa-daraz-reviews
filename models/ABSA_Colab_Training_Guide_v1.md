@@ -2,9 +2,8 @@
 
 **Project:** Aspect-Based Sentiment Analysis (ABSA) with dynamic aspect extraction from Daraz Bangladesh electronics reviews (final-year project).
 **Dataset:** v1.1, collected 12 December 2026. **Notebook:** `absa_training_colab.ipynb` (in this same folder).
-**Your PC does not matter.** All training runs on Google Colab's free GPU. Your computer only needs a browser.
+Training runs on a Google Colab GPU; only a browser is required locally.
 
-> বাংলা সারাংশ: এই গাইডে ধাপে ধাপে দেখানো হয়েছে কীভাবে ফ্রি Google Colab GPU দিয়ে তোমার Daraz রিভিউ ডেটাসেট দিয়ে একটা ABSA মডেল ট্রেন করবে। প্রথমে সহজ baseline, তারপর transformer মডেল। একটা গুরুত্বপূর্ণ সত্য কথা নিচে পরিষ্কার করে বলা আছে — ডেটাসেটে এখনো মানুষের হাতে করা (gold) লেবেল নেই, তাই প্রথম মডেলটা হবে weak label দিয়ে; পেপারের জন্য ছোট একটা gold সেট বানাতে হবে।
 
 ---
 
@@ -29,7 +28,6 @@ A normal model says: mixed/negative. An ABSA model says:
 
 That is much more useful for a seller, a buyer, and a research paper. Your project's special idea is **dynamic aspect extraction**: instead of only using a fixed list of aspects, the system should discover aspect groups from the reviews themselves (explained in Section 9).
 
-> বাংলা: Aspect মানে পণ্যের একটা দিক/অংশ — যেমন ব্যাটারি, সাউন্ড, ক্যামেরা, ডেলিভারি। ABSA মডেল রিভিউ পড়ে বলে দেয় কোন কোন দিক নিয়ে কথা হয়েছে আর প্রতিটা দিক নিয়ে মতামত ভালো না খারাপ।
 
 ---
 
@@ -42,24 +40,24 @@ That is much more useful for a seller, a buyer, and a research paper. Your proje
 | `daraz_electronics_reviews_multi_aspect.csv` | **14,746** | **Primary training set** (descriptive + mentions ≥ 2 aspect groups) |
 | `products.csv` | 314 products, 29 subcategories | Product info |
 
-Key columns you will use: `cleaned_text` (the review text, emoji removed), `rating` (1–5 stars), `language` (`bn` / `en` / `banglish` / `mixed`), `subcategory`, `split` (`train` / `val` / `test`, already made for you, stratified by rating).
+Key columns: `cleaned_text` (the review text, emoji removed), `rating` (1–5 stars), `language` (`bn` / `en` / `banglish` / `mixed`), `subcategory`, `split` (`train` / `val` / `test`, stratified by rating).
 
 Language mix (full set): Bengali 46.6%, English 38.5%, Banglish 13.7%, mixed 1.3%.
-Rating mix: **83.3% five-star** — this is called *class imbalance* (একটা ক্লাস অনেক বেশি, বাকিগুলো কম). The notebook handles it with class weighting, explained in Section 7.
+Rating mix: **83.3% five-star** — this is called *class imbalance*. The notebook handles it with class weighting, explained in Section 7.
 
-The multi-aspect file already has splits: train 11,892 / val 1,376 / test 1,478. **Always train on `train`, tune on `val`, and report final numbers on `test`.** Never train on test — that is like seeing the exam questions before the exam (পরীক্ষার প্রশ্ন আগে দেখে নেওয়া).
+The multi-aspect file already has splits: train 11,892 / val 1,376 / test 1,478. **Always train on `train`, tune on `val`, and report final numbers on `test`.** Never train on test — that is like seeing the exam questions before the exam.
 
 ---
 
 ## 3. ⚠️ The most important honesty point: there are no gold labels yet
 
-Read this before you train anything, and before you talk to your co-supervisor.
+Label limitations should be considered before training or reporting results.
 
 - The dataset has **no human-made (gold) aspect or sentiment labels**.
-- `aspect_keyword_count` and `is_multi_aspect` come from a **keyword lexicon** (a list of words like "battery", "ব্যাটারি", "backup"). If a keyword appears, we *guess* that aspect is mentioned. This is a heuristic (আন্দাজভিত্তিক নিয়ম), not ground truth. It misses paraphrases ("charge thake na" with no battery keyword) and can false-match ("fast delivery" matching performance).
+- `aspect_keyword_count` and `is_multi_aspect` come from a **keyword lexicon**. If a keyword appears, we *guess* that aspect is mentioned. This is a heuristic, not ground truth. It misses paraphrases ("charge thake na" with no battery keyword) and can false-match ("fast delivery" matching performance).
 - `rating` is the reviewer's overall star score, not per-aspect sentiment. A 5-star review can still say "battery kharap".
 
-So how do we train a first model? With **weak labels** (দুর্বল/আন্দাজভিত্তিক লেবেল):
+So how do we train a first model? With **weak labels**:
 
 1. **Aspect weak label:** aspect is "present" if any of its keywords appear in `cleaned_text`.
 2. **Sentiment weak label:** from stars — 4–5★ = positive, 3★ = neutral, 1–2★ = negative.
@@ -70,7 +68,6 @@ This gives you a **working first model and a pipeline you can demo**. But be hon
 - Train on weak labels (big data) → evaluate on gold (truth). This is a legitimate research setup called *weak supervision*.
 - Or fine-tune further on the gold training part and test on gold test part.
 
-> বাংলা: Gold label মানে মানুষ নিজে পড়ে ঠিক করে দিয়েছে কোন aspect আছে আর sentiment কী। এখন আমাদের কাছে সেটা নেই — আছে keyword দিয়ে বানানো weak label। প্রথম মডেল weak label দিয়েই হবে, কিন্তু পেপারের জন্য ছোট একটা gold সেট নিজে annotate করতে হবে। Madam-কে এটা পরিষ্কার করে বললে তিনি খুশি হবেন, কারণ এটা সৎ আর বৈজ্ঞানিক পদ্ধতি।
 
 ---
 
@@ -96,15 +93,14 @@ The dataset's keyword lexicon (in `summary.md`) has 22 aspect groups. For a firs
 | 14 | `charging` | Charging speed/charger | charging, charge, charger, চার্জ, চার্জার |
 | 15 | `service_warranty` | Seller service/warranty | service, warranty, seller, refund, সার্ভিস, ওয়ারেন্টি |
 
-The other 7 lexicon groups (`microphone`, `design`, `size_weight`, `heating`, `software`, `noise_cancellation`, `storage`) can be added later once the pipeline works. Adding an aspect = adding keywords to the lexicon in the notebook and re-running. **Discuss the final taxonomy with your co-supervisor** — she may want it merged/split differently, and her approval makes your paper stronger.
+The other 7 lexicon groups (`microphone`, `design`, `size_weight`, `heating`, `software`, `noise_cancellation`, `storage`) can be added later once the pipeline works. Adding an aspect = adding keywords to the lexicon in the notebook and re-running. The final taxonomy is subject to supervisor approval.
 
-> বাংলা: Taxonomy মানে aspect-গুলোর সাজানো তালিকা। প্রথমে ১৫টা মূল aspect নিয়ে শুরু করো; পরে দরকার হলে বাড়ানো যাবে।
 
 ---
 
 ## 5. Google Colab setup, step by step
 
-Colab is Google's free online notebook service with a free GPU (usually a **Tesla T4, 16 GB**). You write/run Python in cells (ছোট ছোট ব্লক) in your browser.
+Colab is Google's free online notebook service with a free GPU (usually a **Tesla T4, 16 GB**). You write/run Python in cells in your browser.
 
 1. Go to **colab.research.google.com** and sign in with your Google account.
 2. **File → Upload notebook** → choose `absa_training_colab.ipynb` from this folder.
@@ -120,7 +116,6 @@ Colab is Google's free online notebook service with a free GPU (usually a **Tesl
 - GPU quota is not unlimited; if Colab says no GPU available, wait a few hours or use the CPU baseline cells meanwhile.
 - Files uploaded to the session (not Drive) are deleted when the session ends.
 
-> বাংলা: Colab মানে Google-এর ফ্রি অনলাইন কম্পিউটার, যেখানে GPU ফ্রি পাওয়া যায়। Runtime থেকে T4 GPU চালু করতে ভুলো না। মাঝে মাঝে disconnect হতে পারে, তাই মডেল Drive-এ save করা জরুরি — notebook-এ সেটা করাই আছে।
 
 ---
 
@@ -135,22 +130,22 @@ Colab is Google's free online notebook service with a free GPU (usually a **Tesl
 | 4. Baseline | TF-IDF + Logistic Regression (aspects + sentiment) | Fast, strong, honest baseline — runs in ~1 minute |
 | 5. Transformer | Fine-tune XLM-RoBERTa-base, multi-label aspect head | The real model; understands Bangla+English+Banglish |
 | 6. Evaluation | Per-aspect precision/recall/F1 on test split | See which aspects are easy/hard |
-| 7. Inference demo | Type any review → aspects + sentiment | The demo you show madam |
+| 7. Inference demo | Type any review → aspects + sentiment | Inference demonstration |
 | 8. Save/export | Save model to Drive / download zip | Keep your trained model safe |
 
 **Why XLM-RoBERTa-base and not BanglaBERT?** Your data is only ~47% Bengali script; 38.5% is English and ~15% is Banglish/mixed. `csebuetnlp/banglabert` is excellent for Bengali script but was not trained on Roman Banglish or much English. `xlm-roberta-base` is multilingual (100 languages incl. Bengali) and handles code-mixing better. For your paper, comparing the two is actually a nice experiment — the notebook makes swapping the model name a one-line change.
 
-**Why a baseline first?** TF-IDF + Logistic Regression is the classic strong baseline. If your transformer cannot beat it, something is wrong. Papers are expected to report a baseline. (Baseline মানে সহজ মডেল যার সাথে তুলনা করে দেখাতে হয় নতুন মডেল আসলেই ভালো।)
+**Why a baseline first?** TF-IDF + Logistic Regression is the classic strong baseline. If your transformer cannot beat it, something is wrong. Papers are expected to report a baseline.
 
 ---
 
 ## 7. Training details, in simple words
 
-- **Multi-label classification:** one review can have several aspects at once, so the model outputs 15 probabilities (one per aspect), each between 0 and 1. Above 0.5 → aspect present. (Multi-label মানে একসাথে অনেকগুলো উত্তর হতে পারে।)
-- **Fine-tuning:** XLM-R already "knows" language from pre-training on huge text. Fine-tuning (আগে থেকে শেখা মডেলকে নিজের ডেটা দিয়ে আরেকটু শেখানো) teaches it your specific task with your 11,892 training reviews. This is why you do not need a powerful PC or millions of rows.
-- **Epoch:** one full pass over the training data. The notebook uses **3 epochs** — enough for fine-tuning; more usually overfits (মুখস্থ করে ফেলে, নতুন ডেটায় খারাপ করে).
+- **Multi-label classification:** one review can have several aspects at once, so the model outputs 15 probabilities (one per aspect), each between 0 and 1. Above 0.5 → aspect present.
+- **Fine-tuning:** XLM-R already "knows" language from pre-training on huge text. Fine-tuning teaches it your specific task with your 11,892 training reviews. This is why you do not need a powerful PC or millions of rows.
+- **Epoch:** one full pass over the training data. The notebook uses **3 epochs** — enough for fine-tuning; more usually overfits.
 - **Batch size 16, learning rate 2e-5, max length 160 tokens:** safe settings for a free T4. Median review is 10 words, so 160 tokens covers almost everything.
-- **Class weighting / pos_weight:** because 83.3% of reviews are 5-star and some aspects are rare, the loss function is told "rare classes matter more". Without this, the model learns to always say "positive / no aspect" and still looks accurate — a trap. (Accuracy একা দেখলে ধোঁকা খাবে; F1 দেখতে হয়।)
+- **Class weighting / pos_weight:** because 83.3% of reviews are 5-star and some aspects are rare, the loss function is told "rare classes matter more". Without this, the model learns to always say "positive / no aspect" and still looks accurate — a trap.
 - **Checkpoints to Drive:** after each epoch the model is saved to Drive. If Colab disconnects, you restart from the checkpoint, not from zero.
 - **Expected time:** baseline ~1–2 min. Transformer fine-tuning on T4: roughly **10–25 minutes** for 3 epochs on ~12k short reviews. (Estimate — actual time depends on Colab's GPU that day.)
 
@@ -158,8 +153,8 @@ Colab is Google's free online notebook service with a free GPU (usually a **Tesl
 
 For each aspect, on the test set:
 
-- **Precision:** of the reviews where the model *said* "battery", how often was it right? (বললে কতবার ঠিক?)
-- **Recall:** of the reviews that *truly* mention battery, how many did the model catch? (আসলগুলোর কতগুলো ধরতে পারল?)
+- **Precision:** of the reviews where the model *said* "battery", how often was it right?
+- **Recall:** of the reviews that *truly* mention battery, how many did the model catch?
 - **F1:** the balance of the two (harmonic mean). **This is your headline number**, per aspect and averaged (macro-F1 = average over aspects, so rare aspects count equally; micro-F1 = overall).
 
 Expect: frequent, keyword-clear aspects (delivery, price, battery) → higher F1. Vague aspects (build_quality, comfort) → lower F1. And remember Section 3: these F1s are measured against weak labels until you have gold data.
@@ -177,9 +172,8 @@ Plan for ~**1,500–2,000 manually annotated reviews**. That is realistic for a 
 4. If possible, two people annotate the same 200 reviews independently and compute **Cohen's kappa** (agreement score). Kappa > 0.6 is decent, > 0.8 is strong. Report it in the paper.
 5. Split gold data into gold-train / gold-test (e.g. 70/30) and **never** train on gold-test.
 
-**Time estimate:** ~1–2 minutes per review once practiced → 1,500 reviews ≈ 25–50 hours total, split across team members and days. Start with 500 to learn the process, show madam, then scale.
+**Time estimate:** ~1–2 minutes per review once practiced → 1,500 reviews ≈ 25–50 hours total, split across annotators. Start with 500 to validate the process, then scale.
 
-> বাংলা: Annotation মানে মানুষ নিজে রিভিউ পড়ে লেবেল দেওয়া। ১,৫০০–২,০০০ রিভিউ annotate করলেই পেপারের জন্য যথেষ্ট gold ডেটা হবে। এটাই তোমার প্রজেক্টের সবচেয়ে মূল্যবান অংশ হতে পারে, কারণ বাংলা/Banglish ABSA gold ডেটা খুব কম আছে।
 
 ---
 
@@ -214,11 +208,10 @@ This gives your paper a clear story: *weakly-supervised ABSA + dynamic aspect di
 | F1 = 0 for a rare aspect | Too few examples / threshold | Check label counts (notebook prints them); try threshold 0.3–0.4 tuned on val; merge rare aspects |
 | Everything predicted positive | Class imbalance | Confirm class weighting is on; look at per-class F1, not accuracy |
 
-> বাংলা: সবচেয়ে সাধারণ ভুল হলো GPU চালু না করা। আর disconnect হলে ভয় পেয়ো না — Drive-এ checkpoint থাকলে সেখান থেকে আবার শুরু করা যায়।
 
 ---
 
-## 11. What to show your co-supervisor (madam)
+## 11. Results to report
 
 Bring these, in this order:
 
@@ -248,8 +241,8 @@ Ask her specifically: (a) Is the 15-aspect taxonomy acceptable, or should it cha
 
 1. Unzip the dataset zip; keep `daraz_electronics_reviews_multi_aspect.csv` ready. Optionally upload it to Google Drive (`MyDrive/absa/`).
 2. Open `absa_training_colab.ipynb` in Colab; set Runtime → T4 GPU.
-3. Run cells top to bottom through the **baseline** section; screenshot the baseline F1 table.
+3. Run cells top to bottom through the **baseline** section; record the baseline F1 table.
 4. Continue through transformer training; let it run (keep the tab open); confirm the model saved to Drive.
-5. Run the inference demo with your own Bangla/English/Banglish examples; note 3 failures. Then show madam (Section 11) and start gold annotation planning.
+5. Run the inference demo with your own Bangla/English/Banglish examples; note 3 failures. Then report the results (Section 11) and start gold annotation planning.
 
 Good luck — dataset is done, pipeline is ready; annotation is the real research work now.

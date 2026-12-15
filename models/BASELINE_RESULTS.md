@@ -3,7 +3,7 @@
 Dataset: V2.3 `reviews_cleaned_v2.3.csv` (96,774 rows; same schema as V2.2, extra privacy redactions — V2.3 folder appeared during this work, so baselines were run on the newest privacy-clean file).
 Split: product-family group-disjoint ~80/10/10, seed 42 → train 77,418 / val 8,399 / test 8,269 after dropping 2,688 val/test rows whose exact normalized text appears in train (leakage control). TF-IDF: 60,000 features, word 1–2 grams, Bangla-safe tokenizer. Runtime 157.7 s total. Full detail: `baseline_results.json`.
 
-> ⚠️ Weak labels: sentiment from star rating, aspects from keyword lexicon. **Not gold accuracy.** Aspect F1 is very high because keyword labels are easy for a keyword-feature model to copy — say this to madam before she asks.
+> ⚠️ Weak labels: sentiment from star rating, aspects from keyword lexicon. **Not gold accuracy.** Aspect F1 is very high because keyword labels are easy for a keyword-feature model to copy.
 
 ## Sentiment (3-class, all reviews) — TEST
 

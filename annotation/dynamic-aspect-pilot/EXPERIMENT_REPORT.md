@@ -31,7 +31,7 @@ Review×aspect sets, LLM mapped labels as reference: lexicon found 124, LLM 157,
 Lexicon misses Banglish spellings ("crg", "beckup", "bhalo"), implicit aspects, and negation scope; it false-fires on words like "charge" in complaints vs praise alike and cannot assign sentiment at all. It is a weak-label generator, not an extractor.
 
 ## 6. Errors and limitations (observed)
-- **Star–text mismatch is real and frequent in this sample:** 6/100 reviews where aspect sentiment majority contradicts the star rating, all 4–5★ with negative text. Examples: sample 6 (review 55677510613868, 5★, 4 negative aspects: packaging/quality/seller/mic), sample 23 (57667201513868, 5★, "won't turn on, won't charge"), sample 92 (56550043750409, 5★, regret over size/price). No 1–2★-but-positive case in this sample. → Rating-derived sentiment labels are noisy; aspect-level text sentiment must come from the text, confirming madam's warning.
+- **Star–text mismatch is real and frequent in this sample:** 6/100 reviews where aspect sentiment majority contradicts the star rating, all 4–5★ with negative text. Examples: sample 6 (review 55677510613868, 5★, 4 negative aspects: packaging/quality/seller/mic), sample 23 (57667201513868, 5★, "won't turn on, won't charge"), sample 92 (56550043750409, 5★, regret over size/price). No 1–2★-but-positive case in this sample. → Rating-derived sentiment labels are noisy; aspect-level text sentiment must come from the text, confirming that rating and text sentiment can diverge.
 - **Implicit aspects:** 14 annotations are overall_quality with no explicit term — annotation guideline must decide: keep as `overall` or drop. This choice changes counts materially.
 - **Ambiguous sentiment:** "motamuti valo" (okay-ish), "dam onujai thik ache" — coded neu; another annotator may code pos. Neutral is the least reliable class (16/224).
 - **Banglish spelling variance:** beckup/bhalo/vlo/crg/nosto — LLM handled all in this sample; lexicon and token models will not without normalization.
@@ -47,7 +47,7 @@ Lexicon misses Banglish spellings ("crg", "beckup", "bhalo"), implicit aspects, 
 4. Full corpus (96,774): do NOT LLM-annotate everything first. Use the fine-tuned extractor; LLM only for low-confidence/long-tail reviews. Full-corpus LLM annotation would be ~217k aspect labels — feasible technically but wasteful and unverifiable; model-first is cheaper and reproducible for the paper.
 5. Clustering (embeddings of extracted terms) is useful only for taxonomy discovery on the gold set's long tail, not as the primary extractor — Banglish spelling variance fragments clusters.
 
-## 8. Next steps (need Naim/madam approval)
+## 8. Next steps (subject to supervisor approval)
 - Approve emergent ~25-label taxonomy + guidelines.
 - Decide overall_quality keep/drop and neutral definition.
 - Start gold annotation 1,500–2,000 with LLM pre-labels + human correction; double-annotate 200.
