@@ -25,7 +25,7 @@ This project builds ABSA for **Daraz Bangladesh** electronics reviews, which are
 - 📊 **Classical baselines** (Logistic Regression, Complement NB, Linear SVM)
 - 🤖 **XLM-RoBERTa** fine-tuned on Google Colab (aspect macro-F1 **0.9787** on weak labels)
 - 🔍 **Dynamic-aspect pilot** on 100 reviews: 25.4% of aspects fall outside the fixed 15 categories
-- ✍️ **Human annotation** workbooks ready for 6 annotators (100-review pilot, 20 double-annotated)
+- ✍️ **Human (gold) annotation** planned for the 100-review pilot (20 double-annotated)
 
 > ⚠️ **Honest caveat:** there are **no gold (human) labels yet**. Sentiment labels come from star ratings and aspect labels from a keyword lexicon, so current scores measure how well models learn these *weak* signals — they are baselines to beat, **not gold accuracy**. Star ratings sometimes mismatch the review text (e.g. 5★ with a complaint), which gold annotation will fix by trusting the text.
 
@@ -62,7 +62,7 @@ This project builds ABSA for **Daraz Bangladesh** electronics reviews, which are
 | Mixed / code-mixed | 6,700 |
 | Unknown / other | 1,455 |
 
-**Top categories:** earbuds/headphones 17,072 · trimmers/shavers 13,169 · home appliances 9,280 · computer accessories 8,974 · speakers 7,753 · charging cables 6,844 · routers 3,838 · power banks/chargers 3,676 · neckbands 3,495 · smartwatches 3,274 · … (28 categories in total; see the [supervisor report](docs/supervisor-report.md) for the full list.)
+**Top categories:** earbuds/headphones 17,072 · trimmers/shavers 13,169 · home appliances 9,280 · computer accessories 8,974 · speakers 7,753 · charging cables 6,844 · routers 3,838 · power banks/chargers 3,676 · neckbands 3,495 · smartwatches 3,274 · … (28 categories in total.)
 
 **What each record contains (55 fields, grouped):** review ID, rating, standardized date, helpful count, verified purchase · three text versions (original / cleaned / normalized; emoji and negation preserved) · product name, brand, price, category, product URL, product rating/review count · language label + confidence/uncertain flag · candidate flags (descriptive, multi-aspect) · duplicate-group and product-family/model-group IDs (leakage control) · provenance (source, sampling type, collection batch/time).
 
@@ -103,11 +103,9 @@ Full report: [`annotation/dynamic-aspect-pilot/EXPERIMENT_REPORT.md`](annotation
 
 ## Human Annotation (Next Step)
 
-Blank workbooks for **6 annotators** are ready in [`annotation/human-annotation/`](annotation/human-annotation/): all 100 pilot reviews assigned, 20 double-annotated independently for agreement measurement, star ratings and AI predictions hidden, sentiment/aspect-type dropdowns, and a Bengali guideline with explicit vs. implicit aspect examples. Annotation fields are blank — no human labels exist yet.
+Gold annotation is the next step: all 100 pilot reviews assigned across 6 annotators, 20 double-annotated independently for agreement measurement, with star ratings and AI predictions hidden. Annotation fields are blank — no human labels exist yet.
 
-> `annotation/ai-reference-private/` holds AI-generated pilot labels for later comparison only; annotators should not use it, so annotation stays independent.
-
-**Planned path:** pilot annotation → agreement check → gold set of 1,500–2,000 reviews (LLM pre-label + human verification) → fine-tune XLM-RoBERTa on gold → report gold-based metrics against the baselines. Final direction follows the co-supervisor's guideline (options in the [supervisor report](docs/supervisor-report.md)).
+**Planned path:** pilot annotation → agreement check → gold set of 1,500–2,000 reviews (LLM pre-label + human verification) → fine-tune XLM-RoBERTa on gold → report gold-based metrics against the baselines.
 
 ## How to Run
 
@@ -119,7 +117,6 @@ Blank workbooks for **6 annotators** are ready in [`annotation/human-annotation/
 4. Run the smoke test — it must pass before training.
 5. Run baselines, then the XLM-RoBERTa section.
 
-Step-by-step guide: [`models/BASELINE_GUIDE.md`](models/BASELINE_GUIDE.md)
 
 **Locally (baselines, CPU):**
 
@@ -139,26 +136,19 @@ python models/run_baselines.py
 │   ├── dataset_v2.4.xlsx                    Excel version
 │   └── reviews_sample_2000.csv              2,000-row sample
 ├── docs/
-│   ├── supervisor-report.md / .pdf          progress report for co-supervisor
-│   ├── supervisor-summary.md
 │   ├── dataset-card.md
 │   ├── data-dictionary.md
-│   ├── collection-methodology.md
-│   └── dataset-changelog-v2.4.md
+│   └── collection-methodology.md
 ├── models/
 │   ├── absa_baselines_colab_v2.ipynb        Colab notebook (baselines + XLM-RoBERTa)
-│   ├── BASELINE_GUIDE.md                    how to run, step by step
 │   ├── BASELINE_RESULTS.md                  results + honest reading
 │   ├── baseline_results.json
 │   └── run_baselines.py
 ├── annotation/
-│   ├── dynamic-aspect-pilot/                100-review pilot + experiment report
-│   ├── human-annotation/                    6 blank annotator workbooks + Bengali guideline
-│   └── ai-reference-private/                AI pilot labels — not for annotator use
+│   └── dynamic-aspect-pilot/                100-review pilot + experiment report
 └── scripts/
     ├── scrape_daraz_reviews.py              collection
-    ├── clean_dataset.py · fix_dataset.py    cleaning
-    └── audit_dataset.py · verify_v2.py …    audits & verification
+    └── clean_dataset.py                     cleaning
 ```
 
 ## Limitations
