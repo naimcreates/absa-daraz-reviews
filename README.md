@@ -19,15 +19,15 @@ This project builds ABSA for **Daraz Bangladesh** electronics reviews, which are
 
 ## Highlights
 
-- 📦 **96,774 reviews** collected, cleaned, and privacy-checked (Dataset V2.4)
-- 🌐 **4 language varieties** kept as-written — nothing translated
-- 🔐 **3 privacy audits** — phone numbers and emails: **0** in the final dataset
-- 📊 **Classical baselines** (Logistic Regression, Complement NB, Linear SVM)
-- 🤖 **XLM-RoBERTa** fine-tuned on Google Colab (aspect macro-F1 **0.9787** on weak labels)
-- 🔍 **Dynamic-aspect pilot** on 100 reviews: 25.4% of aspects fall outside the fixed 15 categories
-- ✍️ **Human (gold) annotation** planned for the 100-review pilot (20 double-annotated)
+- **96,774 reviews** collected, cleaned, and privacy-checked (Dataset V2.4)
+- **4 language varieties** kept as-written — nothing translated
+- **3 privacy audits** — phone numbers and emails: **0** in the final dataset
+- **Classical baselines** (Logistic Regression, Complement NB, Linear SVM)
+- **XLM-RoBERTa** fine-tuned on Google Colab (aspect macro-F1 **0.9787** on weak labels)
+- **Dynamic-aspect pilot** on 100 reviews: 25.4% of aspects fall outside the fixed 15 categories
+- **Human (gold) annotation** planned for the 100-review pilot (20 double-annotated)
 
-> ⚠️ **Honest caveat:** there are **no gold (human) labels yet**. Sentiment labels come from star ratings and aspect labels from a keyword lexicon, so current scores measure how well models learn these *weak* signals — they are baselines to beat, **not gold accuracy**. Star ratings sometimes mismatch the review text (e.g. 5★ with a complaint), which gold annotation will fix by trusting the text.
+> **Note:** there are **no gold (human) labels yet**. Sentiment labels come from star ratings and aspect labels from a keyword lexicon, so current scores measure how well models learn these *weak* signals — they are baselines to beat, **not gold accuracy**. Star ratings sometimes mismatch the review text (e.g. 5★ with a complaint), which gold annotation will fix by trusting the text.
 
 ---
 
@@ -72,7 +72,7 @@ This project builds ABSA for **Daraz Bangladesh** electronics reviews, which are
 |---|---|
 | [`data/daraz_electronics_dataset_v2.4.zip`](data/daraz_electronics_dataset_v2.4.zip) | Full dataset bundle: CSV + Parquet + Excel + changelog (~45 MB) |
 | [`data/dataset_v2.4.xlsx`](data/dataset_v2.4.xlsx) | Excel version for quick viewing |
-| [`data/reviews_sample_2000.csv`](data/reviews_sample_2000.csv) | First 2,000 rows — peek without downloading everything |
+| [`data/reviews_sample_2000.csv`](data/reviews_sample_2000.csv) | First 2,000 rows — sample for quick inspection |
 
 The full CSV (`reviews_cleaned_v2.4.csv`, ~126 MB) is inside the zip; it exceeds GitHub's per-file limit and Google Sheets' import limit, so it is not committed loose. A summary + labeled samples are also on [Google Sheets](https://docs.google.com/spreadsheets/d/1CBiMqMpjlv8UFLYXI2eOlNBM-mwrqj8TfHHqGftvw9E/edit).
 
@@ -80,7 +80,7 @@ The full CSV (`reviews_cleaned_v2.4.csv`, ~126 MB) is inside the zip; it exceeds
 
 Buyer names were **never collected**. Three independent privacy audits were run, each fixing what the previous missed (phone numbers in Bangla digits and separator formats, order IDs, URLs, handles, personal/shop/channel names). Final V2.4: **phone-like numbers 0, emails 0**; remaining name hits were manually checked as false positives.
 
-Honest residual: generic seller mentions and town-level locations remain, and verbatim text is in principle searchable — the dataset is **de-identified, not anonymous**, and the paper will state this. Earlier dataset versions are superseded and should not be shared.
+Residual risk: generic seller mentions and town-level locations remain, and verbatim text is in principle searchable — the dataset is **de-identified, not anonymous**, and the paper will state this. Earlier dataset versions are superseded and should not be shared.
 
 ## Models and Results
 
@@ -129,7 +129,7 @@ python models/run_baselines.py
 
 ```
 .
-├── README.md                  ← you are here
+├── README.md                  
 ├── requirements.txt
 ├── data/
 │   ├── daraz_electronics_dataset_v2.4.zip   full dataset bundle (CSV+Parquet+Excel)
@@ -141,7 +141,7 @@ python models/run_baselines.py
 │   └── collection-methodology.md
 ├── models/
 │   ├── absa_baselines_colab_v2.ipynb        Colab notebook (baselines + XLM-RoBERTa)
-│   ├── BASELINE_RESULTS.md                  results + honest reading
+│   ├── BASELINE_RESULTS.md                  results
 │   ├── baseline_results.json
 │   └── run_baselines.py
 ├── annotation/
@@ -163,7 +163,7 @@ python models/run_baselines.py
 
 ## License
 
-**Not yet decided.** The dataset must not be redistributed until the co-supervisor decides on licensing/release (project-only use vs. research release with terms). Review text originates from Daraz Bangladesh public review pages; collection was rate-limited with no login or access-control bypass.
+**Not yet decided.** The dataset must not be redistributed until the supervisor decides on licensing/release (project-only use vs. research release with terms). Review text originates from Daraz Bangladesh public review pages; collection was rate-limited with no login or access-control bypass.
 
 ---
 
